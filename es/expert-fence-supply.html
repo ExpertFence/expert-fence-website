@@ -141,16 +141,11 @@ h2{font-size:clamp(30px,4vw,44px);margin-top:12px}
 .carry{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .carry button{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:700 14px var(--sans);color:var(--forest);cursor:pointer;transition:.35s var(--ease)}
 .carry button:hover{border-color:var(--lime-strong);transform:translateY(-2px);box-shadow:0 8px 18px rgba(14,39,22,.08)}
-.carry i{width:18px;height:18px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.carry .chip{width:48px;height:20px;flex:none;object-fit:contain;transition:transform .5s var(--ease),filter .5s var(--ease);filter:drop-shadow(0 1px 0 rgba(255,255,255,.6))}
+.carry button:hover .chip{transform:translateY(-2px) rotate(-6deg) scale(1.12);filter:drop-shadow(0 4px 5px rgba(14,39,22,.18))}
+.carry button{padding:8px 16px 8px 12px}
 
 /* swatches */
-.sw-pine{background:repeating-linear-gradient(92deg,#E7D9A6 0 9px,#DCC98D 9px 11px,#EADFB2 11px 24px,#D6C383 24px 26px)}
-.sw-cedar{background:repeating-linear-gradient(91deg,#B5714A 0 10px,#A3613D 10px 12px,#BF7D55 12px 26px,#9B5735 26px 28px)}
-.sw-clear{background:repeating-linear-gradient(90deg,#CE9A73 0 22px,#C48D66 22px 23px,#D4A37D 23px 44px)}
-.sw-jap{background:repeating-linear-gradient(90deg,#E9C9A4 0 14px,#DDB98F 14px 16px,#EFD4B4 16px 30px)}
-.sw-vinyl{background:linear-gradient(90deg,#fff 0 30%,#EEF3EA 30% 32%,#fff 32% 64%,#EEF3EA 64% 66%,#fff 66%)}
-.sw-alu{background:repeating-linear-gradient(90deg,#1F2A22 0 6px,transparent 6px 34px),linear-gradient(#E8F2E1,#E8F2E1)}
-.sw-hw{background:radial-gradient(circle at 20% 50%,#6E7B71 0 11px,transparent 12px),radial-gradient(circle at 50% 50%,#8D998F 0 15px,transparent 16px),radial-gradient(circle at 80% 50%,#5E6A60 0 9px,transparent 10px),linear-gradient(#DDEBD3,#DDEBD3)}
 
 /* WHO / STEPS */
 .band{background:#fff}
@@ -783,13 +778,13 @@ mark{background:linear-gradient(transparent 55%,rgba(168,224,127,.75) 55%);color
       <span class="eyebrow rv">Lo que tenemos</span>
       <h2 class="rv" style="--d:.06s">Madera, vinilo y herrajes</h2>
       <div class="carry rv" style="--d:.12s">
-        <button type="button" data-cat="pine"><i class="sw-pine"></i>Pino tratado</button>
-        <button type="button" data-cat="cedar"><i class="sw-cedar"></i>Cedro rojo del oeste</button>
-        <button type="button" data-cat="cedar"><i class="sw-clear"></i>Cedro clear</button>
-        <button type="button" data-cat="cedar"><i class="sw-jap"></i>Cedro japonés</button>
-        <button type="button" data-cat="vinyl"><i class="sw-vinyl"></i>Vinilo</button>
-        <button type="button" data-cat="aluminum"><i class="sw-alu"></i>Aluminio <small>(pronto)</small></button>
-        <button type="button" data-cat="hardware"><i class="sw-hw"></i>Herrajes</button>
+        <button type="button" data-cat="pine"><img class="chip" src="../assets/img/chips/pine.png" alt="" width="48" height="20" loading="lazy" decoding="async">Pino tratado</button>
+        <button type="button" data-cat="cedar"><img class="chip" src="../assets/img/chips/cedar.png" alt="" width="48" height="20" loading="lazy" decoding="async">Cedro rojo del oeste</button>
+        <button type="button" data-cat="cedar"><img class="chip" src="../assets/img/chips/clear.png" alt="" width="48" height="20" loading="lazy" decoding="async">Cedro clear</button>
+        <button type="button" data-cat="cedar"><img class="chip" src="../assets/img/chips/japanese.png" alt="" width="48" height="20" loading="lazy" decoding="async">Cedro japonés</button>
+        <button type="button" data-cat="vinyl"><img class="chip" src="../assets/img/chips/vinyl.png" alt="" width="48" height="20" loading="lazy" decoding="async">Vinilo</button>
+        <button type="button" data-cat="aluminum"><img class="chip" src="../assets/img/chips/aluminum.png" alt="" width="48" height="20" loading="lazy" decoding="async">Aluminio <small>(pronto)</small></button>
+        <button type="button" data-cat="hardware"><img class="chip" src="../assets/img/chips/hardware.png" alt="" width="48" height="20" loading="lazy" decoding="async">Herrajes</button>
       </div>
       <div class="who">
         <div class="rv"><h3>Propietarios y DIY</h3><p>Material profesional, con consejos de gente que construye cercas todos los días.</p></div>
