@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Delivery Tracking | Expert Fence Supply</title>
+<link rel="icon" type="image/svg+xml" href="/assets/img/logo-supply-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@800;900&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--mint-50:#F5FCF0;--mint-100:#E8F8DC;--mint-300:#B6E596;--lime:#A8E07F;--lime-strong:#8BD35E;--green:#3F8F2E;--green-dark:#2C6B20;--forest:#173D22;--forest-900:#0E2716;--muted:#4D6653;--line:#D5E8C8;--amber:#E0A526;--slab:'Roboto Slab',Georgia,serif;--sans:Manrope,system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;font-family:var(--sans);background:var(--mint-50);color:#16301D;font-size:16px;line-height:1.55}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{background:var(--forest-900);color:var(--lime);padding:0 20px}
+.bar{max-width:1180px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px;color:var(--lime);text-decoration:none}
+.logo img{width:46px}.logo b{font:900 20px var(--slab);text-transform:uppercase;letter-spacing:.02em}.logo small{display:block;font-size:11px;letter-spacing:.3em;font-weight:800}
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap}
+nav.tabs button{background:none;border:1px solid rgba(168,224,127,.35);color:var(--lime);padding:9px 15px;border-radius:999px;font:700 14px var(--sans);cursor:pointer;min-height:40px}
+nav.tabs button.on{background:var(--lime);color:var(--forest)}
+main{max-width:1180px;margin:auto;padding:36px 20px 80px}
+h1{font:900 clamp(30px,4.5vw,44px)/1.08 var(--slab);color:var(--forest);margin:0 0 8px}
+h2{font:800 22px/1.2 var(--slab);color:var(--forest);margin:0 0 12px}
+.sub{color:var(--muted);margin:0 0 24px}
+.card{background:#fff;border-radius:22px;padding:26px;box-shadow:0 8px 28px rgba(14,39,22,.08)}
+input,select,textarea{width:100%;font:600 16px var(--sans);padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--mint-50);color:#16301D}
+label{display:block;font-size:13.5px;font-weight:800;color:var(--muted);margin-bottom:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;border:0;font:800 14px var(--sans);cursor:pointer;text-decoration:none;transition:.25s var(--ease)}
+.b-dark{background:var(--forest);color:var(--lime)}.b-lime{background:var(--lime);color:var(--forest)}.b-ghost{background:#fff;color:var(--forest);box-shadow:inset 0 0 0 1.5px var(--mint-300)}.b-red{background:#fbe4df;color:#8a2a1a}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.msg{font-size:14px;color:var(--muted);margin:10px 0 0}.err{color:#8a2a1a;font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);opacity:0;padding:12px 20px;border-radius:999px;background:var(--forest);color:var(--lime);font-weight:800;transition:.4s var(--ease);pointer-events:none}.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo" href="/expert-fence-supply.html"><img src="/assets/img/logo-supply-icon.svg" alt=""><span><b>Expert Fence</b><small>SUPPLY · DELIVERIES</small></span></a>
+  <nav class="tabs" id="tabs" hidden>
+    <button type="button" data-v="track">Track delivery</button>
+    <button type="button" data-v="office">Panel Expert Fence</button>
+    <button type="button" data-v="process">Cómo funciona</button>
+    <button type="button" data-v="out">Salir</button>
+  </nav>
+</div></header>
+
+<main>
+<!-- LOGIN -->
+<style>
+.login{max-width:440px;margin:40px auto;display:grid;gap:14px}
+.login .art{height:120px;border-radius:16px;background:var(--forest);overflow:hidden}
+</style>
+<section id="login" class="card login" hidden>
+  <div class="art"><svg viewBox="0 0 400 120" width="100%" height="100%" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="86" width="400" height="34" fill="#0E2716"/><g fill="#A8E07F" id="pick"></g><rect y="56" width="400" height="6" fill="#8BD35E"/><rect y="92" width="400" height="6" fill="#8BD35E"/><g transform="translate(230,62)"><rect width="104" height="34" rx="3" fill="#F5FCF0"/><rect x="104" y="9" width="34" height="25" rx="3" fill="#E0A526"/><rect x="110" y="13" width="18" height="10" rx="2" fill="#173D22"/><circle cx="24" cy="38" r="9" fill="#0E2716"/><circle cx="84" cy="38" r="9" fill="#0E2716"/><circle cx="122" cy="38" r="9" fill="#0E2716"/><text x="10" y="22" font-family="Roboto Slab,Georgia,serif" font-weight="900" font-size="11" fill="#173D22">EXPERT FENCE</text></g></svg></div>
+  <h1 style="font-size:30px;margin:6px 0 0">Delivery tracking</h1>
+  <p class="sub" style="margin:0">Sign in with your Expert Fence Supply username and password.</p>
+  <form id="loginForm" style="display:grid;gap:12px">
+    <div><label for="user">Username</label><input id="user" autocomplete="username" required></div>
+    <div><label for="pass">Password</label><input id="pass" type="password" autocomplete="current-password" required></div>
+    <button class="btn b-dark" type="submit" id="loginBtn">Sign in →</button>
+  </form>
+  <p class="msg" id="loginMsg" role="alert"></p>
+  <p class="msg" style="margin:0">Questions: (703) 751-3008 · sales@expertfence.com</p>
+</section>
+
+<!-- TRACK -->
+<style>
+.search{display:flex;gap:10px;flex-wrap:wrap;background:var(--mint-100);padding:14px;border-radius:18px}
+.search input{flex:1 1 220px;background:#fff}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:26px 0 6px}
+.step{text-align:center;position:relative;padding-top:44px;font-size:14px;font-weight:800;color:var(--forest)}
+.step::before{content:"";position:absolute;top:15px;left:-50%;width:100%;height:6px;background:var(--line)}
+.step:first-child::before{display:none}
+.step .dot{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--line);z-index:1;display:grid;place-items:center;color:var(--forest);font-size:14px}
+.step.done::before,.step.now::before{background:var(--lime-strong)}
+.step.done .dot{background:var(--lime-strong);border-color:var(--lime-strong)}
+.step.now .dot{background:var(--amber);border-color:var(--amber)}
+.step .t{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.step:not(.done):not(.now){color:var(--muted);font-weight:600}
+@media(max-width:640px){.steps{grid-template-columns:1fr;gap:4px}.step{text-align:left;padding:6px 0 6px 44px}.step::before{left:11px;top:-50%;width:6px;height:100%}.step .dot{left:0;top:6px;transform:none}}
+.grid2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;margin-top:20px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+dl.info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0}dl.info dt{color:var(--muted);font-size:14px}dl.info dd{margin:0;font-weight:700}
+.map{min-height:260px;border-radius:22px;background:var(--forest);color:var(--mint-100);display:grid;place-items:center;text-align:center;padding:24px}
+.map h3{font:800 20px var(--slab);color:var(--lime);margin:8px 0 4px}
+ul.items{list-style:none;padding:0;margin:0}ul.items li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}ul.items b{min-width:3ch;color:var(--green-dark)}
+.status{font:900 clamp(26px,3.5vw,36px)/1.1 var(--slab);color:var(--forest);margin:4px 0 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sp{justify-content:space-between}
+.note{padding:18px 20px;border-radius:18px;background:var(--mint-100)}
+</style>
+<section id="v-track" hidden>
+  <h1>Where's my delivery?</h1>
+  <p class="sub">Enter your invoice number — it is your tracking number.</p>
+  <form class="search" id="trackForm"><label for="inv" hidden>Invoice number</label><input id="inv" placeholder="Invoice number (e.g. 10482)" autocomplete="off"><button class="btn b-dark" type="submit">Track</button></form>
+  <div id="trackOut" style="margin-top:24px"></div>
+</section>
+
+<!-- OFFICE -->
+<style>
+.office{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:start}
+@media(max-width:960px){.office{grid-template-columns:1fr}}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.fgrid .full{grid-column:1/-1}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+.chk{display:flex;gap:10px;align-items:center;font-weight:800;color:var(--forest);font-size:15px}.chk input{width:22px;height:22px}
+.dl{display:grid;gap:12px}
+.drow{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 6px 22px rgba(14,39,22,.07)}
+.st{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--mint-100);color:var(--green-dark)}.st.no{background:#fff3d6;color:#8a5a00}
+.small{font-size:13.5px;color:var(--muted)}
+</style>
+<section id="v-office" hidden>
+  <h1>Panel de entregas</h1>
+  <p class="sub">Captura la entrega, marca <b>Autorizar</b> y avanza el estado. Solo las entregas autorizadas se pueden rastrear.</p>
+  <div class="office">
+    <form class="card" id="dForm">
+      <h2 id="formTitle">Nueva entrega</h2>
+      <div class="fgrid">
+        <div><label for="f_inv">Invoice #</label><input id="f_inv" required></div>
+        <div><label for="f_date">Fecha de entrega</label><input id="f_date" type="date"></div>
+        <div><label for="f_cust">Cliente</label><input id="f_cust"></div>
+        <div><label for="f_phone">Teléfono cliente (no lo ve el cliente)</label><input id="f_phone" type="tel"></div>
+        <div class="full"><label for="f_addr">Dirección de entrega</label><input id="f_addr"></div>
+        <div><label for="f_win">Ventana de horario</label><select id="f_win"><option>7:00 AM – 10:00 AM</option><option>10:00 AM – 1:00 PM</option><option>1:00 PM – 4:00 PM</option><option>All day</option></select></div>
+        <div><label for="f_truck">Camión</label><input id="f_truck" placeholder="Truck 2 – Flatbed"></div>
+        <div><label for="f_driver">Chofer</label><input id="f_driver"></div>
+        <div><label for="f_yard">Yardero encargado (no lo ve el cliente)</label><input id="f_yard"></div>
+        <div class="full"><label for="f_items">Materiales — una línea por artículo: cantidad + descripción (sin precios)</label><textarea id="f_items" rows="5" placeholder="40 4x4x8 Pressure Treated Pine"></textarea></div>
+        <div class="full"><label for="f_notes">Nota para el cliente (en inglés)</label><textarea id="f_notes" rows="2" placeholder="Please keep the driveway clear for the flatbed."></textarea></div>
+        <div class="full"><label for="f_geo">Link de ubicación Geotab (se pega cuando el camión sale)</label><input id="f_geo" type="url" placeholder="https://…"></div>
+        <div class="full"><label class="chk"><input type="checkbox" id="f_auth"> Autorizar seguimiento para el cliente</label></div>
+      </div>
+      <div class="row" style="margin-top:18px"><button class="btn b-dark" type="submit">Guardar entrega</button><button class="btn b-ghost" type="button" id="fReset">Limpiar</button></div>
+      <p class="msg" id="saveMsg" role="status"></p>
+    </form>
+    <div>
+      <div class="row sp" style="margin-bottom:12px"><h2 style="margin:0">Entregas</h2><button class="btn b-ghost" type="button" id="reload">Actualizar</button></div>
+      <div class="dl" id="dList"><p class="small">Cargando…</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<style>
+.fstep{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding-bottom:22px;position:relative}
+.fstep::before{content:"";position:absolute;left:25px;top:50px;bottom:0;width:3px;background:var(--line)}.fstep:last-child::before{display:none}
+.fstep .n{width:52px;height:52px;border-radius:50%;background:var(--forest);color:var(--lime);display:grid;place-items:center;font:900 20px var(--slab)}
+.fstep h3{font:800 19px var(--slab);color:var(--forest);margin:6px 0 4px}.fstep p{margin:0;max-width:70ch}
+.who{display:inline-block;font-size:13px;font-weight:800;color:var(--green-dark);background:var(--mint-100);padding:2px 10px;border-radius:99px;margin-top:6px}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}@media(max-width:860px){.phases{grid-template-columns:1fr}}
+.phases ul{margin:0;padding-left:18px}
+</style>
+<section id="v-process" hidden lang="es">
+  <h1 style="max-width:22ch">El invoice es el número de rastreo, y solo funciona cuando Expert Fence lo autoriza</h1>
+  <div id="flow" style="margin-top:24px"></div>
+  <h2 style="font-size:28px;margin-top:20px">Conexión con Geotab, por fases</h2>
+  <div class="phases">
+    <div class="card"><h2>Fase 1 · Ahora</h2><ul><li>La oficina captura y autoriza cada entrega.</li><li>El estado se avanza a mano: Preparando → Cargado → En camino → Entregado.</li></ul></div>
+    <div class="card"><h2>Fase 2 · Link de Geotab</h2><ul><li>En MyGeotab se crea un link para compartir la ubicación del camión, con hora de inicio y de vencimiento.</li><li>Se pega en la entrega cuando el camión sale: el cliente ve “See truck live”.</li></ul></div>
+    <div class="card"><h2>Fase 3 · Automático</h2><ul><li>El servidor del sitio lee la posición del camión con la API de MyGeotab.</li><li>Zonas en el yard y en la dirección del cliente cambian el estado solas y calculan la hora de llegada.</li></ul></div>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var KEY='efs-delivery-token', STEPS=['Order placed','Authorized','Preparing in yard','Loaded on truck','Out for delivery','Delivered'], ES=['Pedido recibido','Autorizado','Preparando en yard','Cargado','En camino','Entregado'];
+  var list=[], loaded=false;
+  function $(i){return document.getElementById(i);}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function tok(){try{return sessionStorage.getItem(KEY)||window.__t||'';}catch(e){return window.__t||'';}}
+  function setTok(t){window.__t=t;try{t?sessionStorage.setItem(KEY,t):sessionStorage.removeItem(KEY);}catch(e){}}
+  function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');setTimeout(function(){t.classList.remove('on');},1900);}
+  function fmt(iso){if(!iso)return '';var d=new Date(iso);return isNaN(d)?'':d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});}
+  function api(method,body,qs){
+    return fetch('/api/deliveries'+(qs||''),{method:method,headers:{'Content-Type':'application/json','Authorization':'Bearer '+tok()},body:body?JSON.stringify(body):undefined})
+      .then(function(r){return r.json().catch(function(){return {success:'false',message:'Server error'};}).then(function(j){if(r.status===401&&!(body&&body.action==='login')){signOut('Tu sesión terminó. Entra de nuevo.');}return j;});});
+  }
+
+  // pickets
+  var p='';for(var x=4;x<400;x+=20)p+='<path d="M'+x+' 46 l7 -12 l7 12 v74 h-14z"/>';$('pick').innerHTML=p;
+
+  /* login */
+  function signOut(m){setTok('');$('tabs').hidden=true;['track','office','process'].forEach(function(v){$('v-'+v).hidden=true;});$('login').hidden=false;$('pass').value='';$('loginMsg').textContent=m||'';}
+  $('loginForm').addEventListener('submit',function(e){
+    e.preventDefault();$('loginBtn').disabled=true;$('loginMsg').textContent='';
+    api('POST',{action:'login',user:$('user').value,pass:$('pass').value}).then(function(j){
+      $('loginBtn').disabled=false;
+      if(j.success==='true'){setTok(j.token);$('pass').value='';start();}
+      else{$('loginMsg').innerHTML='<span class="err">'+esc(j.message||'Could not sign in.')+'</span>';}
+    }).catch(function(){$('loginBtn').disabled=false;$('loginMsg').innerHTML='<span class="err">No connection. Try again.</span>';});
+  });
+
+  /* nav */
+  var views=['track','office','process'];
+  function show(v){if(views.indexOf(v)<0)v='track';views.forEach(function(x){$('v-'+x).hidden=x!==v;});[].forEach.call(document.querySelectorAll('#tabs button'),function(b){b.classList.toggle('on',b.dataset.v===v);});if(location.hash.slice(1)!==v)history.replaceState(null,'','#'+v);if(v==='office'&&!loaded)loadList();}
+  $('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.v==='out')signOut('');else show(b.dataset.v);});
+  addEventListener('hashchange',function(){if(tok())show(location.hash.slice(1));});
+  function start(){$('login').hidden=true;$('tabs').hidden=false;show(location.hash.slice(1)||'track');}
+
+  /* track */
+  $('trackForm').addEventListener('submit',function(e){e.preventDefault();track($('inv').value);});
+  function track(q){
+    q=String(q||'').trim();var out=$('trackOut');if(!q){out.innerHTML='';return;}
+    out.innerHTML='<p class="small">Looking up…</p>';
+    api('GET',null,'?inv='+encodeURIComponent(q)).then(function(j){
+      if(j.success!=='true'){out.innerHTML='<div class="note err">'+esc(j.message||'Something went wrong.')+'</div>';return;}
+      if(!j.found){out.innerHTML='<div class="note"><h2>We can’t show invoice #'+esc(j.inv)+' yet</h2><p style="margin:0">Tracking turns on once Expert Fence has scheduled and authorized your delivery. Questions? Call <b>(703) 751-3008</b> or email <b>sales@expertfence.com</b>.</p></div>';return;}
+      out.innerHTML=render(j.delivery);
+    }).catch(function(){out.innerHTML='<div class="note err">No connection. Try again.</div>';});
+  }
+  function render(d){
+    var st=d.step|0, times=d.times||{};
+    var steps=STEPS.map(function(s,i){return '<div class="step '+(i<st?'done':i===st?'now':'')+'"><span class="dot">'+(i<st?'✓':'')+'</span>'+s+'<span class="t">'+esc(fmt(times[i]))+'</span></div>';}).join('');
+    var items=String(d.items||'').split('\n').map(function(l){return l.trim();}).filter(Boolean).map(function(l){var m=l.match(/^(\d+)\s+(.*)$/);return '<li><b>'+esc(m?m[1]:'')+'</b><span>'+esc(m?m[2]:l)+'</span></li>';}).join('');
+    var date=d.date?new Date(d.date+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):'To be scheduled';
+    var truck='<svg width="120" height="70" viewBox="0 0 120 70" aria-hidden="true"><rect x="4" y="14" width="74" height="34" rx="3" fill="#A8E07F"/><rect x="78" y="24" width="30" height="24" rx="3" fill="#E0A526"/><circle cx="24" cy="54" r="9" fill="#F5FCF0"/><circle cx="92" cy="54" r="9" fill="#F5FCF0"/></svg>';
+    var map=st===5?'<div>'+truck+'<h3>Delivered ✓</h3><p style="margin:0">Thank you for choosing Expert Fence Supply.</p></div>'
+      :(st===4&&/^https:\/\//i.test(d.geo||''))?'<div>'+truck+'<h3>Your truck is on the way</h3><p style="margin:0 0 14px">Live location by Geotab GPS</p><a class="btn b-lime" href="'+esc(d.geo)+'" target="_blank" rel="noopener">See truck live</a></div>'
+      :'<div>'+truck+'<h3>Live truck location</h3><p style="margin:0">'+(st===4?'The live map link will appear here shortly.':'Available once your truck leaves our yard.')+'</p></div>';
+    return '<div class="card"><div class="row sp"><div><span class="small">Invoice #'+esc(d.inv)+'</span><div class="status">'+STEPS[st]+'</div></div><div style="text-align:right"><div class="small">Scheduled delivery</div><b>'+esc(date)+'</b><div>'+esc(d.win||'')+'</div></div></div><div class="steps">'+steps+'</div></div>'
+     +'<div class="grid2"><div class="card"><dl class="info"><dt>Deliver to</dt><dd>'+esc(d.addr||'—')+'</dd><dt>Truck</dt><dd>'+esc(d.truck||'—')+'</dd><dt>Driver</dt><dd>'+esc(d.driver||'—')+'</dd>'+(d.notes?'<dt>Note</dt><dd>'+esc(d.notes)+'</dd>':'')+'</dl>'
+     +'<h2 style="font-size:18px;margin:20px 0 6px">Materials on this delivery</h2><ul class="items">'+(items||'<li>—</li>')+'</ul><p class="small" style="margin:14px 0 0">Please review your materials at delivery. Questions: (703) 751-3008 · sales@expertfence.com</p></div>'
+     +'<div class="map">'+map+'</div></div>';
+  }
+
+  /* office */
+  var F=['inv','date','cust','phone','addr','win','truck','driver','yard','items','notes','geo'];
+  function fill(d){F.forEach(function(k){$('f_'+k).value=d&&d[k]!=null?d[k]:'';});if(!d)$('f_win').selectedIndex=0;$('f_auth').checked=!!(d&&d.auth);$('formTitle').textContent=d?'Editar invoice #'+d.inv:'Nueva entrega';$('f_inv').readOnly=!!d;}
+  $('fReset').onclick=function(){fill(null);$('saveMsg').textContent='';};
+  $('reload').onclick=loadList;
+  $('dForm').addEventListener('submit',function(e){
+    e.preventDefault();var d={auth:$('f_auth').checked};F.forEach(function(k){d[k]=$('f_'+k).value;});
+    $('saveMsg').textContent='Guardando…';
+    api('POST',{action:'save',delivery:d}).then(function(j){
+      if(j.success!=='true'){$('saveMsg').innerHTML='<span class="err">'+esc(j.message||'No se pudo guardar.')+'</span>';return;}
+      upsert(j.delivery);fill(j.delivery);$('saveMsg').textContent='Guardado: invoice #'+j.delivery.inv+(j.delivery.auth?' · autorizado':' · sin autorizar (el cliente no lo puede ver)');toast('Entrega guardada');
+    });
+  });
+  function upsert(d){var i=list.findIndex(function(x){return x.inv===d.inv;});if(i>=0)list.splice(i,1);list.unshift(d);renderList();}
+  function loadList(){
+    api('GET',null,'?all=1').then(function(j){
+      if(j.success!=='true'){$('dList').innerHTML='<p class="err">'+esc(j.message||'No se pudo cargar.')+'</p>';return;}
+      loaded=true;list=j.deliveries||[];renderList();
+    });
+  }
+  function renderList(){
+    $('dList').innerHTML=list.length?list.map(function(d){
+      return '<div class="drow" data-inv="'+esc(d.inv)+'"><div class="row sp"><div><b style="color:var(--forest)">#'+esc(d.inv)+'</b> · '+esc(d.cust||'')+'<div class="small">'+esc(d.date||'sin fecha')+' · '+esc(d.win||'')+' · '+esc(d.driver||'sin chofer')+'</div></div><span class="st '+(d.auth?'':'no')+'">'+(d.auth?ES[d.step]:'Sin autorizar')+'</span></div>'
+       +'<div class="row" style="margin-top:12px">'+(d.auth&&d.step<5?'<button class="btn b-dark" data-a="next">→ '+ES[d.step+1]+'</button>':'')+(d.auth&&d.step>1?'<button class="btn b-ghost" data-a="back" aria-label="Regresar estado">↶</button>':'')+'<button class="btn b-ghost" data-a="edit">Editar</button><button class="btn b-ghost" data-a="view">Ver como cliente</button><button class="btn b-red" data-a="del">Borrar</button></div></div>';
+    }).join(''):'<p class="small">Todavía no hay entregas. Captura la primera a la izquierda.</p>';
+  }
+  $('dList').addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;var inv=b.closest('.drow').dataset.inv,d=list.find(function(x){return x.inv===inv;});
+    var a=b.dataset.a;
+    if(a==='edit'){fill(d);$('dForm').scrollIntoView({behavior:'smooth'});}
+    if(a==='view'){show('track');$('inv').value=inv;track(inv);}
+    if(a==='next'||a==='back'){api('POST',{action:'step',inv:inv,dir:a==='next'?1:-1}).then(function(j){if(j.success==='true'){upsert(j.delivery);toast(ES[j.delivery.step]);}else toast(j.message||'Error');});}
+    if(a==='del'){if(b.dataset.sure){api('POST',{action:'delete',inv:inv}).then(function(j){if(j.success==='true'){list=list.filter(function(x){return x.inv!==inv;});renderList();toast('Borrada');}});}else{b.dataset.sure='1';b.textContent='¿Seguro? Borrar';}}
+  });
+
+  /* process */
+  var FLOW=[
+   ['Se genera el invoice','El cliente hace su pedido en Expert Fence Supply y paga. Su número de invoice será su número de rastreo.','Oficina'],
+   ['La oficina captura la entrega','En “Panel Expert Fence” se pone invoice, cliente, dirección, fecha, horario, camión, chofer, yardero y materiales (sin precios).','Oficina'],
+   ['Autorizar','Se marca “Autorizar seguimiento”. Sin esto, el invoice solo muestra un aviso con el teléfono de la oficina.','Oficina'],
+   ['El cliente recibe su acceso','Se le da el link, el usuario y la contraseña, y su número de invoice (puede ir en el delivery ticket).','Ventas / Oficina'],
+   ['Yard prepara y carga','El yardero arma el pedido con su lista en español. La oficina avanza: Preparando en yard → Cargado.','Yardero'],
+   ['Sale el camión','Estado “En camino”. Se crea el link de ubicación en Geotab y se pega en la entrega: el cliente ve el camión en vivo.','Chofer / Oficina'],
+   ['Entregado','Se marca “Entregado”. El link de Geotab vence solo y el cliente ve la confirmación.','Chofer / Oficina']];
+  $('flow').innerHTML=FLOW.map(function(f,i){return '<div class="fstep"><div class="n">'+(i+1)+'</div><div><h3>'+f[0]+'</h3><p>'+f[1]+'</p><span class="who">'+f[2]+'</span></div></div>';}).join('');
+
+  if(tok())start();else signOut('');
+})();
+</script>
+</body>
+</html>

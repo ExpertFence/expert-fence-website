@@ -48,3 +48,12 @@ npx serve .
 Customer reviews on Expert Fence Supply (`api/reviews.mjs`) go live as soon as the customer posts them
 (reviews the spam check flags wait for approval). Manage them at `/expert-fence-supply.html/admin`
 (sign-in link emailed to an admin address): hide, delete or reply as "Expert Fence ★".
+
+## Supply delivery tracking
+
+Private page at `/expert-fence-supply.html/tracking` (`supply-tracking.html` + `api/deliveries.mjs`, not linked
+or indexed). Sign-in uses one shared username and password set in Vercel environment variables
+`DELIVERY_USER` and `DELIVERY_PASS` (never in this repo). The office saves a delivery under its invoice number and
+ticks "Authorize"; customers then track it by invoice number. When the truck leaves, paste the MyGeotab
+asset-location sharing link into the delivery and the customer gets a "See truck live" button. Stored in the same
+Upstash Redis as the lead tracker (`delivery:<invoice>`, sorted set `deliveries`).

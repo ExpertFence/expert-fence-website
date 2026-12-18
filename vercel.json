@@ -245,11 +245,28 @@
     {
       "source": "/es/expert-fence-supply.html/admin",
       "destination": "/supply-admin.html"
+    },
+    {
+      "source": "/expert-fence-supply.html/tracking",
+      "destination": "/supply-tracking.html"
+    },
+    {
+      "source": "/es/expert-fence-supply.html/tracking",
+      "destination": "/supply-tracking.html"
     }
   ],
   "headers": [
     {
       "source": "/supply-admin.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/supply-tracking.html",
       "headers": [
         {
           "key": "X-Robots-Tag",
