@@ -794,6 +794,51 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
   .rv{opacity:1;transform:none}
   .mgroups .product{filter:none!important}
 }
+
+/* ===== Dec 2026 polish: mobile filters, open status, policies, footer ===== */
+@media (max-width:760px){ .mfacets{flex-wrap:nowrap;align-items:stretch;min-width:0} .fg{min-width:0} }
+.instock .opn{font-weight:600;color:var(--muted)}
+.instock.closed i{background:#C9CFC4;animation:none}
+.policies{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.policy{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;box-shadow:0 8px 22px rgba(14,39,22,.05)}
+.policy .pi{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--mint-100);color:var(--green-dark)}
+.policy .pi svg{width:22px;height:22px}
+.policy h3{font-size:16.5px;margin:2px 0 5px}
+.policy p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
+@media (max-width:980px){ .policies{grid-template-columns:1fr 1fr} }
+@media (max-width:640px){ .policies{grid-template-columns:1fr} }
+footer .fhours{display:grid;grid-template-columns:auto auto;gap:2px 16px}
+footer .fhours span{color:#86A779}
+footer .flinks{display:flex;flex-direction:column;gap:4px}
+footer .flinks button{background:none;border:0;padding:0;color:var(--lime);font:700 14.5px var(--sans);cursor:pointer;text-align:left}
+footer .flinks button:hover,footer a:hover{text-decoration:underline}
+footer .fpay{color:#86A779;font-size:13.5px;margin-top:6px}
+
+.lbl-short{display:none}
+@media (max-width:760px){ .tab .lbl-full{display:none} .tab .lbl-short{display:inline} }
+/* ===== Holiday touches (only Dec 1 – Jan 6, via body.xmas) ===== */
+.xmas-ribbon{display:none}
+body.xmas .xmas-ribbon{display:flex;position:relative;z-index:60;align-items:center;justify-content:center;gap:12px;padding:9px 48px;background:linear-gradient(90deg,#7A1F1F,#9E2A2A 50%,#7A1F1F);color:#FFF4E6;font:700 13.5px/1.35 var(--sans);text-align:center}
+body.xmas .xmas-ribbon svg{flex:none;width:18px;height:18px;color:#F4D27A}
+body.xmas .xmas-ribbon a{color:#F4D27A;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+body.xmas .xmas-ribbon .xr-x{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:17px;font-weight:900;cursor:pointer}
+body.xmas .xmas-ribbon .xr-x:hover{background:rgba(255,255,255,.25)}
+.xmas-lights{display:none}
+body.xmas .xmas-lights{display:block;position:absolute;left:0;right:0;bottom:-11px;height:22px;pointer-events:none;z-index:2;overflow:hidden}
+body.xmas .xmas-lights svg.wire{position:absolute;inset:0;width:100%;height:100%}
+body.xmas .xmas-lights i{position:absolute;top:var(--y,6px);width:8px;height:12px;border-radius:50% 50% 45% 45%;background:var(--c);box-shadow:0 0 10px 2px var(--c);animation:twinkle 2.6s ease-in-out infinite;animation-delay:var(--dl)}
+body.xmas .xmas-lights i::before{content:"";position:absolute;top:-3px;left:2px;width:4px;height:4px;border-radius:1px;background:#2B3A2E}
+@keyframes twinkle{0%,100%{opacity:1;filter:brightness(1.1)}50%{opacity:.45;filter:brightness(.8)}}
+.xsnow{display:none}
+body.xmas .xsnow{display:block;position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+body.xmas .xsnow b{position:absolute;top:-12px;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 2px rgba(23,61,34,.35),0 0 6px rgba(255,255,255,.9);opacity:.85;animation:xfall linear infinite}
+@keyframes xfall{to{transform:translate(var(--sx,20px),var(--sy,620px))}}
+body.xmas .hero .wrap,body.xmas .page-hero .wrap{position:relative;z-index:1}
+body.xmas .hero{position:relative}
+body.xmas .latest .ph{position:relative}
+body.xmas .latest .ph::after{content:"";position:absolute;left:14px;top:14px;width:46px;height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='17' fill='none' stroke='%232E7D32' stroke-width='9'/%3E%3Ccircle cx='24' cy='24' r='17' fill='none' stroke='%2366BB6A' stroke-width='3' stroke-dasharray='3 5'/%3E%3Cg fill='%23C62828'%3E%3Ccircle cx='12' cy='14' r='2.4'/%3E%3Ccircle cx='36' cy='13' r='2.4'/%3E%3Ccircle cx='9' cy='30' r='2.4'/%3E%3Ccircle cx='39' cy='31' r='2.4'/%3E%3Ccircle cx='24' cy='7' r='2.4'/%3E%3C/g%3E%3Cpath d='M18 40l6-5 6 5-6 3z' fill='%23C62828'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+@media (max-width:760px){ body.xmas .xmas-ribbon{font-size:12.5px;padding:8px 44px 8px 14px;justify-content:flex-start;text-align:left} body.xmas .xmas-ribbon svg{display:none} }
+@media (prefers-reduced-motion:reduce){ body.xmas .xsnow{display:none} body.xmas .xmas-lights i{animation:none} }
 </style>
 </head>
 <body class="entering">
@@ -842,6 +887,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 </div>
 
 <div class="stage">
+<div class="xmas-ribbon" id="xmasRibbon" role="note"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 4.5H9.8z"/><path d="M12 5l4.5 6h-2.2l3.7 5h-2.5l3 4H5.5l3-4H6l3.7-5H7.5z"/><rect x="10.8" y="20" width="2.4" height="2.5" rx=".5"/></svg><span>¡Felices fiestas de parte de Expert Fence Supply! Gracias por construir con nosotros en 2026. <a href="#trucks" data-go="trucks">Mira lo que acaba de llegar →</a></span><button class="xr-x" type="button" aria-label="Cerrar">×</button></div>
 <header class="site">
   <div class="wrap bar">
     <a class="logo" href="#overview" data-go="overview" aria-label="Expert Fence Supply">
@@ -857,7 +903,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
         <span class="pill" aria-hidden="true"></span>
         <button class="tab" role="tab" id="t-overview" aria-controls="overview" aria-selected="true" data-go="overview">
           <svg viewBox="0 0 172 152" fill="currentColor" aria-hidden="true"><g transform="translate(0,8)"><polygon points="24,57.5 146,43.3 146,51.1 24,63.5"/><polygon points="24,79.8 146,76.8 146,84.6 24,85.8"/><polygon points="24,103.6 146,112.4 146,120.2 24,109.6"/><polygon points="32,46.7 41,43.2 41,120.2 32,118.0"/><polygon points="48,44.1 57,40.6 57,122.3 48,120.1"/><polygon points="64,41.4 73,38.0 73,124.4 64,122.2"/><polygon points="80,38.8 89,35.3 89,126.5 80,124.3"/><polygon points="96,36.2 105,32.7 105,128.6 96,126.4"/><polygon points="112,33.6 121,30.1 121,130.7 112,128.5"/><polygon points="128,31.0 137,27.5 137,132.8 128,130.6"/><rect x="12" y="40" width="12" height="80" rx="1"/><path d="M18 14 C22 22 25 26 25 31 C25 35 22 38 18 38 C14 38 11 35 11 31 C11 26 14 22 18 14Z"/><rect x="13" y="37" width="10" height="4"/><rect x="146" y="22" width="15" height="114" rx="1"/><path d="M153.5 -6 C158.5 4 162 9 162 15 C162 20 158 24 153.5 24 C149 24 145 20 145 15 C145 9 148.5 4 153.5 -6Z"/><rect x="147" y="22" width="13" height="5"/></g></svg>
-          <span>Expert Fence</span>
+          <span><span class="lbl-full">Expert Fence</span><span class="lbl-short">Inicio</span></span>
         </button>
         <button class="tab" role="tab" id="t-materials" aria-controls="materials" aria-selected="false" data-go="materials">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg>
@@ -882,13 +928,14 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </a>
     </div>
   </div>
+  <div class="xmas-lights" id="xmasLights" aria-hidden="true"></div>
 </header>
 
 <main>
 <!-- =================== TAB 1: EXPERT FENCE =================== -->
 <div class="panel active" id="overview" role="tabpanel" aria-labelledby="t-overview">
 
-  <section class="hero">
+  <section class="hero"><div class="xsnow" aria-hidden="true"></div>
     <div class="wrap">
       <div>
         <span class="eyebrow rv">Materiales para cercas y maderería · Alexandria, VA</span>
@@ -906,7 +953,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
           <div class="stat"><strong>Entrega</strong><span>En DC, MD y VA</span></div>
           <div class="stat"><strong>Contratistas</strong><span>Precios especiales</span></div>
         </div>
-        <div class="instock"><i></i> En inventario en la yarda de Alexandria</div>
+        <div class="instock" id="openNow"><i></i> <span>En inventario en la yarda de Alexandria<span class="opn"></span></span></div>
       </div>
     </div>
     <svg class="hills" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true">
@@ -976,7 +1023,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
   <section class="block" style="padding-top:0">
     <div class="wrap">
       <div class="yard rv">
-        <img src="../assets/img/yard-alexandria.jpg" alt="Yarda de Expert Fence Supply, Alexandria VA" loading="lazy">
+        <img width="1200" height="900" src="../assets/img/yard-alexandria.jpg" alt="Yarda de Expert Fence Supply, Alexandria VA" loading="lazy">
         <div class="info">
           <span class="eyebrow">Visite la yarda</span>
           <h2 style="margin-top:10px">6027 Farrington Avenue</h2>
@@ -1010,11 +1057,19 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </div>
     </div>
   </section>
+  <section class="block" id="policies">
+    <div class="wrap">
+      <span class="eyebrow rv">Antes de ordenar</span>
+      <h2 class="rv">Bueno saber</h2>
+      <p class="lead rv">Algunas políticas sencillas de la yarda que mantienen cada pedido correcto, seguro y a tiempo.</p>
+      <div class="policies"><div class="policy rv" style="--d:0.00s"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Yarda solo para personal</h3><p>Por la seguridad de todos, solo el personal de Expert Fence puede entrar a la yarda o usar las herramientas.</p></div></div><div class="policy rv" style="--d:0.05s"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></span><div><h3>Revise su lista</h3><p>Por favor revise cada artículo y cantidad antes de que hagamos el pedido. Preparamos exactamente lo que usted aprueba.</p></div></div><div class="policy rv" style="--d:0.10s"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span><div><h3>Pago antes de recoger</h3><p>Todo el material se paga antes de recogerlo o de la entrega. Aceptamos Zelle y tarjetas (las tarjetas tienen un cargo por procesamiento).</p></div></div><div class="policy rv" style="--d:0.15s"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></span><div><h3>Material cortado es venta final</h3><p>El material aprobado que necesita corte se cobra y se debe recoger.</p></div></div><div class="policy rv" style="--d:0.20s"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 010 10h-3"/></svg></span><div><h3>Devoluciones</h3><p>El material de inventario devuelto tiene un cargo de reposición del 30%.</p></div></div><div class="policy rv" style="--d:0.25s"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></span><div><h3>Pedidos especiales</h3><p>Los materiales de pedido especial no se pueden devolver.</p></div></div></div>
+    </div>
+  </section>
 </div>
 
 <!-- =================== TAB 2: MATERIALS =================== -->
 <div class="panel" id="materials" role="tabpanel" aria-labelledby="t-materials">
-  <section class="page-hero">
+  <section class="page-hero"><div class="xsnow" aria-hidden="true"></div>
     <div class="wrap">
       <span class="eyebrow">Madera y materiales para cercas</span>
       <h1>Materiales</h1>
@@ -1035,7 +1090,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
         <div class="sugg" id="mqSugg" role="listbox" aria-label="Sugerencias" hidden></div>
         <nav class="mmini" id="mmini" aria-label="Categorías"><button type="button" data-cat="all" class="on">Todos<i>0</i></button><button type="button" data-cat="boards">Tablas y piquetes<i>0</i></button><button type="button" data-cat="rails">Rieles 2x4<i>0</i></button><button type="button" data-cat="posts">Postes<i>0</i></button><button type="button" data-cat="cuts">Cortes<i>0</i></button><button type="button" data-cat="hardware">Herrajes<i>0</i></button></nav>
       </div>
-      <nav class="mcats" id="mcats" aria-label="Categorías de materiales"><button class="mcat on" type="button" data-cat="all" aria-pressed="true"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img src="../assets/img/products/pt-1x6x6.jpg" alt="" loading="lazy"><img src="../assets/img/products/pt-post-4x4x8.jpg" alt="" loading="lazy"><img src="../assets/img/products/t-hinge.jpg" alt="" loading="lazy"></span><span class="mc-name">Todos los materiales</span><span class="mc-sub">Todo lo de la yarda</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="boards" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V7l2.5-3L9 7v14"/><path d="M10.5 21V7L13 4l2.5 3v14"/><path d="M17 21V7l2.5-3L22 7v14"/><path d="M2 12h20M2 17h20" opacity=".45"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img src="../assets/img/products/pt-1x6x6.jpg" alt="" loading="lazy"><img src="../assets/img/products/wrc-1x6x6.jpg" alt="" loading="lazy"><img src="../assets/img/products/wrcc-1x6x6.jpg" alt="" loading="lazy"></span><span class="mc-name">Tablas y piquetes</span><span class="mc-sub">Piquetes y privacidad</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="rails" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/><path d="M7 6h3M13 12h4M6 18h2"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img src="../assets/img/products/pt-2x4x8.jpg" alt="" loading="lazy"><img src="../assets/img/products/wrc-2x4x8.jpg" alt="" loading="lazy"></span><span class="mc-name">Rieles 2x4</span><span class="mc-sub">Rieles y estructura</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="posts" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6l2-2 2 2v15H5z"/><path d="M10 6l2-2 2 2v15h-4z"/><path d="M15 6l2-2 2 2v15h-4z"/><path d="M3 21h18"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img src="../assets/img/products/pt-post-4x4x8.jpg" alt="" loading="lazy"><img src="../assets/img/products/pt-post-6x6x8.jpg" alt="" loading="lazy"></span><span class="mc-name">Postes</span><span class="mc-sub">4x4 y 6x6</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="cuts" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V10.5L4.5 9 6 4l1.5 5L6 10.5"/><path d="M12 21V9.5l-2-1.5L12 2l2 6-2 1.5"/><path d="M18 21V10.5L16.5 9 18 4l1.5 5-1.5 1.5"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img src="../assets/img/products/cut-fg-neck-1x4.jpg" alt="" loading="lazy"><img src="../assets/img/products/cut-fg-post-4x4.jpg" alt="" loading="lazy"><img src="../assets/img/products/cut-fg-noneck-1x6.jpg" alt="" loading="lazy"></span><span class="mc-name">Cortes</span><span class="mc-sub">French Gothic</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="hardware" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5l1.5 3v13L5 21.5 3.5 18.5v-13z"/><path d="M6.5 9.5h9l5 2.5-5 2.5h-9"/><path d="M11 12h.01M16 12h.01"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img src="../assets/img/products/t-hinge.jpg" alt="" loading="lazy"><img src="../assets/img/products/thumb-latch.jpg" alt="" loading="lazy"><img src="../assets/img/products/vinyl-gate-hinge.jpg" alt="" loading="lazy"></span><span class="mc-name">Herrajes</span><span class="mc-sub">Bisagras y cerrojos</span><span class="mc-n" aria-label="artículos">0</span></button></nav>
+      <nav class="mcats" id="mcats" aria-label="Categorías de materiales"><button class="mcat on" type="button" data-cat="all" aria-pressed="true"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img width="1200" height="900" src="../assets/img/products/pt-1x6x6.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/pt-post-4x4x8.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/t-hinge.jpg" alt="" loading="lazy"></span><span class="mc-name">Todos los materiales</span><span class="mc-sub">Todo lo de la yarda</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="boards" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V7l2.5-3L9 7v14"/><path d="M10.5 21V7L13 4l2.5 3v14"/><path d="M17 21V7l2.5-3L22 7v14"/><path d="M2 12h20M2 17h20" opacity=".45"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img width="1200" height="900" src="../assets/img/products/pt-1x6x6.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/wrc-1x6x6.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/wrcc-1x6x6.jpg" alt="" loading="lazy"></span><span class="mc-name">Tablas y piquetes</span><span class="mc-sub">Piquetes y privacidad</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="rails" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/><path d="M7 6h3M13 12h4M6 18h2"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img width="1200" height="900" src="../assets/img/products/pt-2x4x8.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/wrc-2x4x8.jpg" alt="" loading="lazy"></span><span class="mc-name">Rieles 2x4</span><span class="mc-sub">Rieles y estructura</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="posts" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6l2-2 2 2v15H5z"/><path d="M10 6l2-2 2 2v15h-4z"/><path d="M15 6l2-2 2 2v15h-4z"/><path d="M3 21h18"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img width="1200" height="900" src="../assets/img/products/pt-post-4x4x8.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/pt-post-6x6x8.jpg" alt="" loading="lazy"></span><span class="mc-name">Postes</span><span class="mc-sub">4x4 y 6x6</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="cuts" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V10.5L4.5 9 6 4l1.5 5L6 10.5"/><path d="M12 21V9.5l-2-1.5L12 2l2 6-2 1.5"/><path d="M18 21V10.5L16.5 9 18 4l1.5 5-1.5 1.5"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img width="1200" height="900" src="../assets/img/products/cut-fg-neck-1x4.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/cut-fg-post-4x4.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/cut-fg-noneck-1x6.jpg" alt="" loading="lazy"></span><span class="mc-name">Cortes</span><span class="mc-sub">French Gothic</span><span class="mc-n" aria-label="artículos">0</span></button><button class="mcat" type="button" data-cat="hardware" aria-pressed="false"><span class="mc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2.5l1.5 3v13L5 21.5 3.5 18.5v-13z"/><path d="M6.5 9.5h9l5 2.5-5 2.5h-9"/><path d="M11 12h.01M16 12h.01"/></svg></span><span class="mc-thumbs" aria-hidden="true"><img width="1200" height="900" src="../assets/img/products/t-hinge.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/thumb-latch.jpg" alt="" loading="lazy"><img width="1200" height="900" src="../assets/img/products/vinyl-gate-hinge.jpg" alt="" loading="lazy"></span><span class="mc-name">Herrajes</span><span class="mc-sub">Bisagras y cerrojos</span><span class="mc-n" aria-label="artículos">0</span></button></nav>
       <div class="mfacets" id="mfacets"><div class="fg" data-fg="wood"><span class="fl">Madera</span><button type="button" data-f="wood" data-v="pt"><img src="../assets/img/chips/pine.png" alt="" width="34" height="14"><span>Pino tratado</span><i></i></button><button type="button" data-f="wood" data-v="knotty"><img src="../assets/img/chips/cedar.png" alt="" width="34" height="14"><span>Cedro con nudos</span><i></i></button><button type="button" data-f="wood" data-v="clear"><img src="../assets/img/chips/clear.png" alt="" width="34" height="14"><span>Cedro clear</span><i></i></button></div><div class="fg" data-fg="size"><span class="fl">Medida</span><button type="button" data-f="size" data-v="1x4"><span>1x4</span><i></i></button><button type="button" data-f="size" data-v="1x6"><span>1x6</span><i></i></button><button type="button" data-f="size" data-v="2x2"><span>2x2</span><i></i></button><button type="button" data-f="size" data-v="2x4"><span>2x4</span><i></i></button><button type="button" data-f="size" data-v="4x4"><span>4x4</span><i></i></button><button type="button" data-f="size" data-v="6x6"><span>6x6</span><i></i></button></div><div class="fg" data-fg="style"><span class="fl">Estilo</span><button type="button" data-f="style" data-v="neck"><span>Con cuello</span><i></i></button><button type="button" data-f="style" data-v="noneck"><span>Sin cuello</span><i></i></button><button type="button" data-f="style" data-v="post"><span>En postes</span><i></i></button></div><div class="fg" data-fg="for"><span class="fl">Para</span><button type="button" data-f="for" data-v="wood"><span>Portones de madera</span><i></i></button><button type="button" data-f="for" data-v="vinyl"><span>Portones de vinilo</span><i></i></button></div></div>
       <div class="mstatus"><p id="mstat" aria-live="polite"></p><div class="mactive" id="mactive"></div><button class="mreset" id="mreset" type="button" hidden>Borrar todo ×</button></div>
     <div class="snone" id="mqNone" hidden>
@@ -1051,7 +1106,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       <div class="products">
       <article class="product" data-product="pt-1x6x6" data-group="boards" data-wood="pt" data-size="1x6" data-style="" data-for="" style="--i:0" data-kw="pine pino treated tratado tratada pt board tabla picket piquete privacy privacidad fence cerca 1x6">
         <div class="pimg" data-open-product="pt-1x6x6">
-          <img src="../assets/img/products/pt-1x6x6.jpg" alt="Tabla de pino tratado 1x6x6 grado #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-1x6x6.jpg" alt="Tabla de pino tratado 1x6x6 grado #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Pino tratado</span>
         </div>
         <div class="pbody">
@@ -1065,7 +1120,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="pt-1x4x8" data-group="boards" data-wood="pt" data-size="1x4" data-style="" data-for="" style="--i:1" data-kw="pine pino treated tratado tratada pt board tabla picket piquete batten liston trim moldura 1x4">
         <div class="pimg" data-open-product="pt-1x4x8">
-          <img src="../assets/img/products/pt-1x4x8.jpg" alt="Tabla de pino tratado 1x4x8 grado #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-1x4x8.jpg" alt="Tabla de pino tratado 1x4x8 grado #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Pino tratado</span>
         </div>
         <div class="pbody">
@@ -1079,7 +1134,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="wrc-1x6x6" data-group="boards" data-wood="knotty" data-size="1x6" data-style="" data-for="" style="--i:2" data-kw="cedar cedro wrc western red rojo board tabla privacy privacidad picket piquete fence cerca 1x6 natural">
         <div class="pimg" data-open-product="wrc-1x6x6">
-          <img src="../assets/img/products/wrc-1x6x6.jpg" alt="Tabla de cedro rojo del oeste 1x6x6 #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/wrc-1x6x6.jpg" alt="Tabla de cedro rojo del oeste 1x6x6 #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Cedro rojo del oeste</span>
         </div>
         <div class="pbody">
@@ -1093,7 +1148,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="wrc-1x4x8" data-group="boards" data-wood="knotty" data-size="1x4" data-style="" data-for="" style="--i:3" data-kw="cedar cedro wrc western red rojo board tabla picket piquete batten liston trim moldura 1x4 natural">
         <div class="pimg" data-open-product="wrc-1x4x8">
-          <img src="../assets/img/products/wrc-1x4x8.jpg" alt="Tabla de cedro rojo del oeste 1x4x8 #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/wrc-1x4x8.jpg" alt="Tabla de cedro rojo del oeste 1x4x8 #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Cedro rojo del oeste</span>
         </div>
         <div class="pbody">
@@ -1107,7 +1162,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="wrcc-1x6x6" data-group="boards" data-wood="clear" data-size="1x6" data-style="" data-for="" style="--i:4" data-kw="cedar cedro clear limpio sin nudos knot-free premium wrc western red rojo board tabla horizontal privacy privacidad fence cerca 1x6">
         <div class="pimg" data-open-product="wrcc-1x6x6">
-          <img src="../assets/img/products/wrcc-1x6x6.jpg" alt="Tabla de cedro rojo del oeste clear 1x6x6 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/wrcc-1x6x6.jpg" alt="Tabla de cedro rojo del oeste clear 1x6x6 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Cedro clear</span>
         </div>
         <div class="pbody">
@@ -1121,7 +1176,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="wrcc-1x4x8" data-group="boards" data-wood="clear" data-size="1x4" data-style="" data-for="" style="--i:5" data-kw="cedar cedro clear limpio sin nudos knot-free premium wrc western red rojo board tabla trim moldura batten liston slat 1x4">
         <div class="pimg" data-open-product="wrcc-1x4x8">
-          <img src="../assets/img/products/wrcc-1x4x8.jpg" alt="Tabla de cedro rojo del oeste clear 1x4x8 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/wrcc-1x4x8.jpg" alt="Tabla de cedro rojo del oeste clear 1x4x8 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Cedro clear</span>
         </div>
         <div class="pbody">
@@ -1135,7 +1190,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="wrcc-2x2-picket" data-group="boards" data-wood="clear" data-size="2x2" data-style="" data-for="" style="--i:6" data-kw="2x2 picket piquete cedar cedro clear wrc western red rojo pyramid piramide point punta cut corte baluster balaustre square cuadrado">
         <div class="pimg" data-open-product="wrcc-2x2-picket">
-          <img src="../assets/img/products/wrcc-2x2-picket.jpg" alt="Piquete 2x2 de cedro rojo del oeste clear con punta de pirámide en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/wrcc-2x2-picket.jpg" alt="Piquete 2x2 de cedro rojo del oeste clear con punta de pirámide en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Cedro clear</span>
         </div>
         <div class="pbody">
@@ -1154,7 +1209,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       <div class="products">
       <article class="product" data-product="pt-2x4x8" data-group="rails" data-wood="pt" data-size="2x4" data-style="" data-for="" style="--i:0" data-kw="pine pino treated tratado tratada pt rail riel lumber madera framing estructura 2x4">
         <div class="pimg" data-open-product="pt-2x4x8">
-          <img src="../assets/img/products/pt-2x4x8.jpg" alt="Madera de pino tratado 2x4x8 grado #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-2x4x8.jpg" alt="Madera de pino tratado 2x4x8 grado #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Pino tratado</span>
         </div>
         <div class="pbody">
@@ -1168,7 +1223,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="wrc-2x4x8" data-group="rails" data-wood="knotty" data-size="2x4" data-style="" data-for="" style="--i:1" data-kw="cedar cedro wrc western red rojo rail riel lumber madera framing 2x4 natural">
         <div class="pimg" data-open-product="wrc-2x4x8">
-          <img src="../assets/img/products/wrc-2x4x8.jpg" alt="Madera de cedro rojo del oeste 2x4x8 #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/wrc-2x4x8.jpg" alt="Madera de cedro rojo del oeste 2x4x8 #2 nudosa en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Cedro rojo del oeste</span>
         </div>
         <div class="pbody">
@@ -1187,7 +1242,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       <div class="products">
       <article class="product" data-product="pt-post-4x4x8" data-group="posts" data-wood="pt" data-size="4x4" data-style="" data-for="" style="--i:0" data-kw="french gothic gotico post posts poste postes pine pino treated tratado tratada pt 4x4 4x4x8 ground contacto suelo gate porton fence cerca">
         <div class="pimg" data-open-product="pt-post-4x4x8">
-          <img src="../assets/img/products/pt-post-4x4x8.jpg" alt="Poste de pino tratado 4x4x8 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-post-4x4x8.jpg" alt="Poste de pino tratado 4x4x8 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Poste tratado</span>
         </div>
         <div class="pbody">
@@ -1201,7 +1256,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="pt-post-4x4x10" data-group="posts" data-wood="pt" data-size="4x4" data-style="" data-for="" style="--i:1" data-kw="french gothic gotico post posts poste postes pine pino treated tratado tratada pt 4x4 4x4x10 ground contacto suelo gate porton fence cerca">
         <div class="pimg" data-open-product="pt-post-4x4x10">
-          <img src="../assets/img/products/pt-post-4x4x10.jpg" alt="Poste de pino tratado 4x4x10 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-post-4x4x10.jpg" alt="Poste de pino tratado 4x4x10 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Poste tratado</span>
         </div>
         <div class="pbody">
@@ -1215,7 +1270,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="pt-post-4x4x12" data-group="posts" data-wood="pt" data-size="4x4" data-style="" data-for="" style="--i:2" data-kw="french gothic gotico post posts poste postes pine pino treated tratado tratada pt 4x4 4x4x12 ground contacto suelo gate porton fence cerca">
         <div class="pimg" data-open-product="pt-post-4x4x12">
-          <img src="../assets/img/products/pt-post-4x4x12.jpg" alt="Poste de pino tratado 4x4x12 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-post-4x4x12.jpg" alt="Poste de pino tratado 4x4x12 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Poste tratado</span>
         </div>
         <div class="pbody">
@@ -1229,7 +1284,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="pt-post-6x6x8" data-group="posts" data-wood="pt" data-size="6x6" data-style="" data-for="" style="--i:3" data-kw="french gothic gotico post posts poste postes pine pino treated tratado tratada pt 6x6 6x6x8 ground contacto suelo gate porton fence cerca">
         <div class="pimg" data-open-product="pt-post-6x6x8">
-          <img src="../assets/img/products/pt-post-6x6x8.jpg" alt="Poste de pino tratado 6x6x8 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-post-6x6x8.jpg" alt="Poste de pino tratado 6x6x8 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Poste tratado</span>
         </div>
         <div class="pbody">
@@ -1243,7 +1298,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="pt-post-6x6x10" data-group="posts" data-wood="pt" data-size="6x6" data-style="" data-for="" style="--i:4" data-kw="french gothic gotico post posts poste postes pine pino treated tratado tratada pt 6x6 6x6x10 ground contacto suelo gate porton fence cerca">
         <div class="pimg" data-open-product="pt-post-6x6x10">
-          <img src="../assets/img/products/pt-post-6x6x10.jpg" alt="Poste de pino tratado 6x6x10 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-post-6x6x10.jpg" alt="Poste de pino tratado 6x6x10 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Poste tratado</span>
         </div>
         <div class="pbody">
@@ -1257,7 +1312,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="pt-post-6x6x12" data-group="posts" data-wood="pt" data-size="6x6" data-style="" data-for="" style="--i:5" data-kw="french gothic gotico post posts poste postes pine pino treated tratado tratada pt 6x6 6x6x12 ground contacto suelo gate porton fence cerca">
         <div class="pimg" data-open-product="pt-post-6x6x12">
-          <img src="../assets/img/products/pt-post-6x6x12.jpg" alt="Poste de pino tratado 6x6x12 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/pt-post-6x6x12.jpg" alt="Poste de pino tratado 6x6x12 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Poste tratado</span>
         </div>
         <div class="pbody">
@@ -1276,7 +1331,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       <div class="products">
       <article class="product" data-product="cut-fg-neck-1x6" data-group="cuts" data-wood="" data-size="1x6" data-style="neck" data-for="" style="--i:0" data-kw="cut cuts corte cortes french gothic frances gotico punta top picket piquete neck cuello con 1x6 pine pino cedar cedro">
         <div class="pimg" data-open-product="cut-fg-neck-1x6">
-          <img src="../assets/img/products/cut-fg-neck-1x6.jpg" alt="Punta French Gothic con cuello en tablas 1x6 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/cut-fg-neck-1x6.jpg" alt="Punta French Gothic con cuello en tablas 1x6 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Corte de punta</span>
         </div>
         <div class="pbody">
@@ -1290,7 +1345,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="cut-fg-noneck-1x6" data-group="cuts" data-wood="" data-size="1x6" data-style="noneck" data-for="" style="--i:1" data-kw="cut cuts corte cortes french gothic frances gotico punta top picket piquete no neck without sin cuello 1x6 pine pino cedar cedro">
         <div class="pimg" data-open-product="cut-fg-noneck-1x6">
-          <img src="../assets/img/products/cut-fg-noneck-1x6.jpg" alt="Punta French Gothic sin cuello en tablas 1x6 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/cut-fg-noneck-1x6.jpg" alt="Punta French Gothic sin cuello en tablas 1x6 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Corte de punta</span>
         </div>
         <div class="pbody">
@@ -1304,7 +1359,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="cut-fg-neck-1x4" data-group="cuts" data-wood="" data-size="1x4" data-style="neck" data-for="" style="--i:2" data-kw="cut cuts corte cortes french gothic frances gotico punta top picket piquete neck cuello con 1x4 pine pino cedar cedro">
         <div class="pimg" data-open-product="cut-fg-neck-1x4">
-          <img src="../assets/img/products/cut-fg-neck-1x4.jpg" alt="Punta French Gothic con cuello en tablas 1x4 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/cut-fg-neck-1x4.jpg" alt="Punta French Gothic con cuello en tablas 1x4 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Corte de punta</span>
         </div>
         <div class="pbody">
@@ -1318,7 +1373,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="cut-fg-noneck-1x4" data-group="cuts" data-wood="" data-size="1x4" data-style="noneck" data-for="" style="--i:3" data-kw="cut cuts corte cortes french gothic frances gotico punta top picket piquete no neck without sin cuello 1x4 pine pino cedar cedro">
         <div class="pimg" data-open-product="cut-fg-noneck-1x4">
-          <img src="../assets/img/products/cut-fg-noneck-1x4.jpg" alt="Punta French Gothic sin cuello en tablas 1x4 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/cut-fg-noneck-1x4.jpg" alt="Punta French Gothic sin cuello en tablas 1x4 de pino y cedro en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Corte de punta</span>
         </div>
         <div class="pbody">
@@ -1332,7 +1387,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="cut-fg-post-4x4" data-group="cuts" data-wood="pt" data-size="4x4" data-style="post" data-for="" style="--i:4" data-kw="cut cuts corte cortes french gothic frances gotico punta top post posts poste postes 4x4 pine pino treated tratado notch muesca">
         <div class="pimg" data-open-product="cut-fg-post-4x4">
-          <img src="../assets/img/products/cut-fg-post-4x4.jpg" alt="Corte French Gothic en un poste tratado 4x4 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/cut-fg-post-4x4.jpg" alt="Corte French Gothic en un poste tratado 4x4 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Corte de poste</span>
         </div>
         <div class="pbody">
@@ -1346,7 +1401,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="cut-fg-post-6x6" data-group="cuts" data-wood="pt" data-size="6x6" data-style="post" data-for="" style="--i:5" data-kw="cut cuts corte cortes french gothic frances gotico punta top post posts poste postes 6x6 pine pino treated tratado notch muesca">
         <div class="pimg" data-open-product="cut-fg-post-6x6">
-          <img src="../assets/img/products/cut-fg-post-6x6.jpg" alt="Corte French Gothic en un poste tratado 6x6 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/cut-fg-post-6x6.jpg" alt="Corte French Gothic en un poste tratado 6x6 en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Corte de poste</span>
         </div>
         <div class="pbody">
@@ -1365,7 +1420,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       <div class="products">
       <article class="product" data-product="hw-th-8" data-group="hardware" data-wood="" data-size="" data-style="" data-for="wood" style="--i:0" data-kw="hinge hinges bisagra bisagras t-hinge gate porton hardware herraje herrajes wood madera strap ornamental 8">
         <div class="pimg" data-open-product="hw-th-8">
-          <img src="../assets/img/products/t-hinge.jpg" alt="Bisagra T ornamental de 8&quot; para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/t-hinge.jpg" alt="Bisagra T ornamental de 8&quot; para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Herrajes para madera</span>
         </div>
         <div class="pbody">
@@ -1379,7 +1434,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="hw-th-10" data-group="hardware" data-wood="" data-size="" data-style="" data-for="wood" style="--i:1" data-kw="hinge hinges bisagra bisagras t-hinge gate porton hardware herraje herrajes wood madera strap ornamental 10">
         <div class="pimg" data-open-product="hw-th-10">
-          <img src="../assets/img/products/t-hinge.jpg" alt="Bisagra T ornamental de 10&quot; para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/t-hinge.jpg" alt="Bisagra T ornamental de 10&quot; para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Herrajes para madera</span>
         </div>
         <div class="pbody">
@@ -1393,7 +1448,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="hw-th-12" data-group="hardware" data-wood="" data-size="" data-style="" data-for="wood" style="--i:2" data-kw="hinge hinges bisagra bisagras t-hinge gate porton hardware herraje herrajes wood madera strap ornamental 12">
         <div class="pimg" data-open-product="hw-th-12">
-          <img src="../assets/img/products/t-hinge.jpg" alt="Bisagra T ornamental de 12&quot; para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/t-hinge.jpg" alt="Bisagra T ornamental de 12&quot; para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Herrajes para madera</span>
         </div>
         <div class="pbody">
@@ -1407,7 +1462,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="hw-thumb-latch" data-group="hardware" data-wood="" data-size="" data-style="" data-for="wood" style="--i:3" data-kw="latch latches thumb pulgar pestillo pestillos cerrojo aldaba round bar gate porton hardware herraje herrajes wood madera ornamental">
         <div class="pimg" data-open-product="hw-thumb-latch">
-          <img src="../assets/img/products/thumb-latch.jpg" alt="Pestillo de pulgar de barra redonda para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/thumb-latch.jpg" alt="Pestillo de pulgar de barra redonda para portones de madera en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Herrajes para madera</span>
         </div>
         <div class="pbody">
@@ -1421,7 +1476,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       </article>
       <article class="product" data-product="vy-gate-hinge" data-group="hardware" data-wood="" data-size="" data-style="" data-for="vinyl" style="--i:4" data-kw="vinyl vinilo hinge hinges bisagra bisagras gate porton hardware herraje herrajes regular black negro adjustable ajustable pvc">
         <div class="pimg" data-open-product="vy-gate-hinge">
-          <img src="../assets/img/products/vinyl-gate-hinge.jpg" alt="Bisagra regular negra para portón de vinilo en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
+          <img width="1200" height="900" src="../assets/img/products/vinyl-gate-hinge.jpg" alt="Bisagra regular negra para portón de vinilo en Expert Fence Supply, Alexandria VA" loading="lazy" onerror="this.remove()">
           <span class="ptag">Herrajes para vinilo</span>
         </div>
         <div class="pbody">
@@ -1447,7 +1502,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 
 <!-- =================== TAB 3: RECENT TRUCKS =================== -->
 <div class="panel" id="trucks" role="tabpanel" aria-labelledby="t-trucks">
-  <section class="page-hero">
+  <section class="page-hero"><div class="xsnow" aria-hidden="true"></div>
     <div class="wrap">
       <span class="eyebrow">Llegando a la yarda</span>
       <h1>Camiones recientes</h1>
@@ -1458,7 +1513,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 </div>
 <!-- =================== TAB 4: REVIEWS =================== -->
 <div class="panel" id="reviews" role="tabpanel" aria-labelledby="t-reviews">
-  <section class="page-hero">
+  <section class="page-hero"><div class="xsnow" aria-hidden="true"></div>
     <div class="wrap">
       <span class="eyebrow">Opiniones de clientes</span>
       <h1>Reseñas</h1>
@@ -1506,7 +1561,9 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
       <span class="logo-text"><span class="logo-name"><b>E</b>xpert <b>F</b>ence</span><span class="logo-sub">Supply</span></span>
     </a>
     <div>6027 Farrington Avenue<br>Alexandria, VA 22304</div>
-    <div><a href="tel:+17037513008">(703) 751-3008</a><br><a href="mailto:sales@expertfence.com">sales@expertfence.com</a></div>
+    <div><a href="tel:+17037513008">(703) 751-3008</a><br><a href="mailto:sales@expertfence.com">sales@expertfence.com</a><div class="fpay">Aceptamos Zelle y tarjetas</div></div>
+    <div><b style="color:#E7F5DC">Horario</b><div class="fhours" style="margin-top:6px"><span>Lun – Vie</span><div>7:00 AM – 4:30 PM</div><span>Sábado</span><div>8:00 AM – 12:00 PM</div><span>Domingo</span><div>Cerrado</div></div></div>
+    <div><b style="color:#E7F5DC">Explorar</b><div class="flinks" style="margin-top:6px"><button type="button" data-go="overview">Expert Fence Supply</button><button type="button" data-go="materials">Materiales</button><button type="button" data-go="trucks">Camiones recientes</button><button type="button" data-go="reviews">Reseñas</button></div></div>
     <div><a href="/es/">← Volver a expertfence.com</a></div>
     <div class="legal">© 2026 Expert Fence · VA Lic. #2705136172 · MHIC #105954 · Licencia Clase "A", con fianza y asegurados</div>
   </div>
@@ -1537,7 +1594,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-1x6x6" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-1x6x6">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-1x6x6-detail.jpg" alt="Tabla de pino tratado 1x6x6 grado #2 nudosa" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-1x6x6-detail.jpg" alt="Tabla de pino tratado 1x6x6 grado #2 nudosa" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Pino tratado</div>
@@ -1560,7 +1617,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-1x4x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-1x4x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-1x4x8-detail.jpg" alt="Tabla de pino tratado 1x4x8 grado #2 nudosa" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-1x4x8-detail.jpg" alt="Tabla de pino tratado 1x4x8 grado #2 nudosa" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Pino tratado</div>
@@ -1583,7 +1640,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-2x4x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-2x4x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-2x4x8-detail.jpg" alt="Madera de pino tratado 2x4x8 grado #2 nudosa" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-2x4x8-detail.jpg" alt="Madera de pino tratado 2x4x8 grado #2 nudosa" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Pino tratado</div>
@@ -1606,7 +1663,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-wrc-1x6x6" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-wrc-1x6x6">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/wrc-1x6x6-detail.jpg" alt="Tabla de cedro rojo del oeste 1x6x6 #2 nudosa" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/wrc-1x6x6-detail.jpg" alt="Tabla de cedro rojo del oeste 1x6x6 #2 nudosa" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Cedro rojo del oeste</div>
@@ -1629,7 +1686,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-wrc-1x4x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-wrc-1x4x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/wrc-1x4x8-detail.jpg" alt="Tabla de cedro rojo del oeste 1x4x8 #2 nudosa" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/wrc-1x4x8-detail.jpg" alt="Tabla de cedro rojo del oeste 1x4x8 #2 nudosa" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Cedro rojo del oeste</div>
@@ -1652,7 +1709,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-wrc-2x4x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-wrc-2x4x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/wrc-2x4x8-detail.jpg" alt="Madera de cedro rojo del oeste 2x4x8 #2 nudosa" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/wrc-2x4x8-detail.jpg" alt="Madera de cedro rojo del oeste 2x4x8 #2 nudosa" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Cedro rojo del oeste</div>
@@ -1675,7 +1732,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-hw-th-8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-hw-th-8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/t-hinge-detail.jpg" alt="Bisagra T ornamental de 8&quot; con puntas de lanza y agujeros de diamante" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/t-hinge-detail.jpg" alt="Bisagra T ornamental de 8&quot; con puntas de lanza y agujeros de diamante" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Herrajes para madera</div>
@@ -1698,7 +1755,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-hw-th-10" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-hw-th-10">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/t-hinge-detail.jpg" alt="Bisagra T ornamental de 10&quot; con puntas de lanza y agujeros de diamante" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/t-hinge-detail.jpg" alt="Bisagra T ornamental de 10&quot; con puntas de lanza y agujeros de diamante" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Herrajes para madera</div>
@@ -1721,7 +1778,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-hw-th-12" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-hw-th-12">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/t-hinge-detail.jpg" alt="Bisagra T ornamental de 12&quot; con puntas de lanza y agujeros de diamante" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/t-hinge-detail.jpg" alt="Bisagra T ornamental de 12&quot; con puntas de lanza y agujeros de diamante" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Herrajes para madera</div>
@@ -1744,7 +1801,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-hw-thumb-latch" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-hw-thumb-latch">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/thumb-latch-detail.jpg" alt="Pestillo de pulgar de barra redonda con manija ornamental de punta de lanza" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/thumb-latch-detail.jpg" alt="Pestillo de pulgar de barra redonda con manija ornamental de punta de lanza" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Herrajes para madera</div>
@@ -1767,7 +1824,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-wrcc-1x6x6" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-wrcc-1x6x6">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/wrcc-1x6x6-detail.jpg" alt="Tabla de cedro rojo del oeste clear 1x6x6" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/wrcc-1x6x6-detail.jpg" alt="Tabla de cedro rojo del oeste clear 1x6x6" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Cedro clear</div>
@@ -1790,7 +1847,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-wrcc-1x4x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-wrcc-1x4x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/wrcc-1x4x8-detail.jpg" alt="Tabla de cedro rojo del oeste clear 1x4x8" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/wrcc-1x4x8-detail.jpg" alt="Tabla de cedro rojo del oeste clear 1x4x8" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Cedro clear</div>
@@ -1813,7 +1870,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-post-4x4x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-post-4x4x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-post-4x4x8-detail.jpg" alt="Poste de pino tratado 4x4x8" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-post-4x4x8-detail.jpg" alt="Poste de pino tratado 4x4x8" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Postes tratados</div>
@@ -1836,7 +1893,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-post-4x4x10" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-post-4x4x10">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-post-4x4x10-detail.jpg" alt="Poste de pino tratado 4x4x10" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-post-4x4x10-detail.jpg" alt="Poste de pino tratado 4x4x10" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Postes tratados</div>
@@ -1859,7 +1916,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-post-4x4x12" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-post-4x4x12">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-post-4x4x12-detail.jpg" alt="Poste de pino tratado 4x4x12" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-post-4x4x12-detail.jpg" alt="Poste de pino tratado 4x4x12" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Postes tratados</div>
@@ -1882,7 +1939,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-post-6x6x8" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-post-6x6x8">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-post-6x6x8-detail.jpg" alt="Poste de pino tratado 6x6x8" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-post-6x6x8-detail.jpg" alt="Poste de pino tratado 6x6x8" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Postes tratados</div>
@@ -1905,7 +1962,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-post-6x6x10" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-post-6x6x10">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-post-6x6x10-detail.jpg" alt="Poste de pino tratado 6x6x10" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-post-6x6x10-detail.jpg" alt="Poste de pino tratado 6x6x10" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Postes tratados</div>
@@ -1928,7 +1985,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-pt-post-6x6x12" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-pt-post-6x6x12">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/pt-post-6x6x12-detail.jpg" alt="Poste de pino tratado 6x6x12" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/pt-post-6x6x12-detail.jpg" alt="Poste de pino tratado 6x6x12" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Postes tratados</div>
@@ -1951,7 +2008,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-vy-gate-hinge" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-vy-gate-hinge">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/vinyl-gate-hinge-detail.jpg" alt="Bisagra regular negra para portón de vinilo" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/vinyl-gate-hinge-detail.jpg" alt="Bisagra regular negra para portón de vinilo" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Herrajes para vinilo</div>
@@ -1974,7 +2031,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-cut-fg-neck-1x6" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-cut-fg-neck-1x6">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/cut-fg-neck-1x6-detail.jpg" alt="Punta French Gothic con cuello en tablas 1x6 de pino y cedro" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/cut-fg-neck-1x6-detail.jpg" alt="Punta French Gothic con cuello en tablas 1x6 de pino y cedro" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Tipos de cortes</div>
@@ -1997,7 +2054,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-cut-fg-noneck-1x6" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-cut-fg-noneck-1x6">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/cut-fg-noneck-1x6-detail.jpg" alt="Punta French Gothic sin cuello en tablas 1x6 de pino y cedro" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/cut-fg-noneck-1x6-detail.jpg" alt="Punta French Gothic sin cuello en tablas 1x6 de pino y cedro" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Tipos de cortes</div>
@@ -2020,7 +2077,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-cut-fg-neck-1x4" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-cut-fg-neck-1x4">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/cut-fg-neck-1x4-detail.jpg" alt="Punta French Gothic con cuello en tablas 1x4 de pino y cedro" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/cut-fg-neck-1x4-detail.jpg" alt="Punta French Gothic con cuello en tablas 1x4 de pino y cedro" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Tipos de cortes</div>
@@ -2043,7 +2100,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-cut-fg-noneck-1x4" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-cut-fg-noneck-1x4">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/cut-fg-noneck-1x4-detail.jpg" alt="Punta French Gothic sin cuello en tablas 1x4 de pino y cedro" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/cut-fg-noneck-1x4-detail.jpg" alt="Punta French Gothic sin cuello en tablas 1x4 de pino y cedro" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Tipos de cortes</div>
@@ -2066,7 +2123,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-wrcc-2x2-picket" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-wrcc-2x2-picket">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/wrcc-2x2-picket-detail.jpg" alt="Piquete 2x2 de cedro rojo del oeste clear con punta de pirámide" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/wrcc-2x2-picket-detail.jpg" alt="Piquete 2x2 de cedro rojo del oeste clear con punta de pirámide" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Cedro clear</div>
@@ -2090,7 +2147,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-cut-fg-post-4x4" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-cut-fg-post-4x4">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/cut-fg-post-4x4-detail.jpg" alt="Corte French Gothic en un poste tratado 4x4" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/cut-fg-post-4x4-detail.jpg" alt="Corte French Gothic en un poste tratado 4x4" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Tipos de cortes</div>
@@ -2113,7 +2170,7 @@ mark{background:linear-gradient(transparent 52%,rgba(168,224,127,.8) 52%);color:
 <div class="dlg" id="pdlg-cut-fg-post-6x6" data-pdlg role="dialog" aria-modal="true" aria-labelledby="pTitle-cut-fg-post-6x6">
   <div class="backdrop"></div>
   <div class="sheet">
-    <div class="gal"><div class="main pmain"><img src="../assets/img/products/cut-fg-post-6x6-detail.jpg" alt="Corte French Gothic en un poste tratado 6x6" onerror="this.remove()"></div></div>
+    <div class="gal"><div class="main pmain"><img width="1200" height="1600" src="../assets/img/products/cut-fg-post-6x6-detail.jpg" alt="Corte French Gothic en un poste tratado 6x6" onerror="this.remove()"></div></div>
     <div class="dinfo">
       <button class="close" type="button" aria-label="Cerrar">×</button>
       <div class="when anim">Tipos de cortes</div>
@@ -2297,7 +2354,7 @@ var T = {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(movePill);
 
   /* ---------- What-we-carry buttons open Materials ---------- */
-  document.querySelectorAll('.carry button[data-cat]').forEach(function(b){ b.addEventListener('click', function(){ go('materials'); var P={pine:{wood:'pt'},knotty:{wood:'knotty'},clear:{wood:'clear'},vinyl:{q:'vinyl'},hardware:{cat:'hardware'}}[b.dataset.cat]; if(P && window.efsShop) setTimeout(function(){ window.efsShop.preset(P); },60); }); });
+  document.querySelectorAll('.carry button[data-cat]').forEach(function(b){ b.addEventListener('click', function(){ var dk={vinyl:'vinyl-2026-12',aluminum:'aluminum-2026-12'}[b.dataset.cat]; if (dk && window.efDyk && window.efDyk.show(dk)) return; go('materials'); var P={pine:{wood:'pt'},knotty:{wood:'knotty'},clear:{wood:'clear'},vinyl:{q:'vinyl'},hardware:{cat:'hardware'}}[b.dataset.cat]; if(P && window.efsShop) setTimeout(function(){ window.efsShop.preset(P); },60); }); });
   var toastT;
   function toast(msg){ var t=document.getElementById('toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(function(){ t.classList.remove('on'); },2200); }
 
@@ -2360,6 +2417,7 @@ var T = {
     function open(){ pop.classList.add('open'); pop.setAttribute('aria-hidden','false'); fab.classList.add('pop-open','seen'); ss('efs-dyk-auto','1');
       setTimeout(function(){ var b=pop.querySelector(pop.classList.contains('s2')?'.sizes button, .call':'.ans button'); if(b) b.focus({preventScroll:true}); },350); }
     function close(){ if(!pop.classList.contains('open')) return; pop.classList.remove('open'); pop.setAttribute('aria-hidden','true'); fab.classList.remove('pop-open'); fab.focus({preventScroll:true}); }
+    window.efDyk = { show: function(id){ var k=-1; PR.forEach(function(p,i){ if(p.id===id) k=i; }); if (k<0) return false; idx=k; ss('efs-dyk-cur',String(k)); render(); setTimeout(open,30); return true; } };
     fab.addEventListener('click', open);
     pop.querySelector('.x').addEventListener('click', close);
     pop.addEventListener('click', function(e){
@@ -2381,6 +2439,41 @@ var T = {
       setTimeout(function(){ fab.classList.add('on'); }, 600);
       if (!autoDone) setTimeout(function(){ if (!document.querySelector('.dlg.open')) open(); }, 4500); }
     ready();
+  })();
+
+  /* ---------- Holiday touches (Dec 1 – Jan 6) ---------- */
+  (function(){
+    var n=new Date(), m=n.getMonth(), d=n.getDate();
+    if (!((m===11) || (m===0 && d<=6))) return;
+    document.body.classList.add('xmas');
+    var rb=document.getElementById('xmasRibbon');
+    try { if (sessionStorage.getItem('efs-xr')==='1') rb.remove(); } catch(e){}
+    var xb = rb && rb.querySelector('.xr-x'); if (xb) xb.addEventListener('click', function(){ rb.remove(); try{ sessionStorage.setItem('efs-xr','1'); }catch(e){} });
+    var L=document.getElementById('xmasLights');
+    if (L) { var cols=['#E53935','#FDD835','#A8E07F','#42A5F5','#FF8A65'], N=Math.max(14,Math.round(window.innerWidth/62)), h='<svg class="wire" viewBox="0 0 '+N*10+' 22" preserveAspectRatio="none"><path d="M0 4';
+      for (var i=0;i<N;i++) h+=' Q'+(i*10+5)+' 14 '+(i*10+10)+' 4';
+      h+='" fill="none" stroke="#2B3A2E" stroke-width="1.3"/></svg>';
+      for (var j=0;j<N;j++) h+='<i style="left:calc('+((j+.5)/N*100).toFixed(2)+'% - 4px);--y:8px;--c:'+cols[j%cols.length]+';--dl:-'+(j*0.37%2.6).toFixed(2)+'s"></i>';
+      L.innerHTML=h; }
+    if (!reduce) document.querySelectorAll('.xsnow').forEach(function(z){ var h=''; for (var i=0;i<26;i++){ var sz=(2+Math.random()*5).toFixed(1); h+='<b style="left:'+(Math.random()*100).toFixed(1)+'%;width:'+sz+'px;height:'+sz+'px;opacity:'+(.35+Math.random()*.5).toFixed(2)+';animation-duration:'+(9+Math.random()*10).toFixed(1)+'s;animation-delay:-'+(Math.random()*18).toFixed(1)+'s;--sx:'+((Math.random()-.5)*80).toFixed(0)+'px"></b>'; } z.innerHTML=h; });
+  })();
+
+  /* ---------- Open / closed status (America/New_York) ---------- */
+  (function(){
+    var el=document.getElementById('openNow'); if (!el) return;
+    var HRS={1:[420,990],2:[420,990],3:[420,990],4:[420,990],5:[420,990],6:[480,720]}; // minutes from midnight
+    var CLOSED_DATES=[]; // 'YYYY-MM-DD' holiday closures
+    var S={"openNow": "Abierto ahora hasta las {t}", "closedNow": "Cerrado · abre {d} a las {t}", "days": ["el domingo", "el lunes", "el martes", "el miércoles", "el jueves", "el viernes", "el sábado"], "today": "hoy", "tomorrow": "mañana"};
+    function now(){ try { var p={}; new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false,weekday:'short'}).formatToParts(new Date()).forEach(function(x){ p[x.type]=x.value; });
+      return {ymd:p.year+'-'+p.month+'-'+p.day, wd:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), min:(+p.hour%24)*60+(+p.minute), y:+p.year, mo:+p.month, d:+p.day}; } catch(e){ return null; } }
+    function t12(mn){ var h=Math.floor(mn/60), m=mn%60, ap=h>=12?'PM':'AM'; h=h%12||12; return h+':'+(m<10?'0':'')+m+' '+ap; }
+    function ymdOf(base,add){ var dt=new Date(Date.UTC(base.y,base.mo-1,base.d+add)); return dt.toISOString().slice(0,10); }
+    function upd(){ var n=now(); if(!n) return; var span=el.querySelector('.opn'), h=HRS[n.wd];
+      var openToday = h && CLOSED_DATES.indexOf(n.ymd)<0;
+      if (openToday && n.min>=h[0] && n.min<h[1]) { el.classList.remove('closed'); span.textContent=' · '+S.openNow.replace('{t}',t12(h[1])); return; }
+      for (var k=0;k<8;k++){ var wd=(n.wd+k)%7, hh=HRS[wd]; if(!hh || CLOSED_DATES.indexOf(ymdOf(n,k))>=0) continue; if(k===0 && n.min>=hh[0]) continue;
+        var dn = k===0?S.today:(k===1?S.tomorrow:S.days[wd]); el.classList.add('closed'); span.textContent=' · '+S.closedNow.replace('{d}',dn).replace('{t}',t12(hh[0])); return; } }
+    upd(); setInterval(upd,60000);
   })();
 
   /* ---------- Deliveries ---------- */
