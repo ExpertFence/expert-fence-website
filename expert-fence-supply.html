@@ -265,6 +265,78 @@ legend{font-weight:700;font-size:14px;color:var(--forest);margin-bottom:8px}
 .dcard .from b{color:var(--forest)}
 .empty-d{grid-column:1/-1;text-align:center;padding:60px 20px;border:2px dashed var(--mint-300);border-radius:24px;color:var(--muted)}
 
+/* ---------- DID YOU KNOW? pop-up ---------- */
+.dyk-fab{position:fixed;right:24px;bottom:24px;z-index:250;display:flex;align-items:center;gap:10px;padding:6px 18px 6px 6px;border:0;border-radius:999px;background:var(--forest);color:#fff;font:800 14.5px var(--sans);cursor:pointer;box-shadow:0 14px 34px rgba(14,39,22,.35);transform:translateY(120px);opacity:0;transition:transform .6s var(--ease),opacity .6s var(--ease),background .3s}
+.dyk-fab.on{transform:none;opacity:1}
+.dyk-fab:hover{background:var(--green-dark)}
+.dyk-fab .qm{position:relative;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--forest);font:900 28px/1 var(--slab)}
+.dyk-fab .qm::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--lime);opacity:0;animation:dykRing 2.4s ease-out infinite}
+.dyk-fab .qm i{position:absolute;top:-3px;right:-3px;width:14px;height:14px;border-radius:50%;background:#E5484D;border:2px solid var(--forest)}
+.dyk-fab.seen .qm i{display:none}
+@keyframes dykRing{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.dyk-fab.pop-open{transform:translateY(120px);opacity:0;pointer-events:none}
+.dyk-pop{position:fixed;right:24px;bottom:24px;z-index:260;width:min(420px,calc(100vw - 32px));max-height:calc(100vh - 110px);overflow:auto;border-radius:26px;background:linear-gradient(150deg,var(--forest) 0%,var(--forest-900) 100%);color:#fff;box-shadow:0 30px 80px rgba(0,0,0,.4);padding:28px 26px 24px;transform-origin:100% 100%;transform:scale(.4) translateY(40px);opacity:0;pointer-events:none;transition:transform .55s var(--ease),opacity .4s var(--ease)}
+.dyk-pop.open{transform:none;opacity:1;pointer-events:auto}
+.dyk-pop .x{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:20px;font-weight:900;cursor:pointer;transition:transform .3s var(--ease),background .3s}
+.dyk-pop .x:hover{background:var(--lime);color:var(--forest);transform:rotate(90deg)}
+.dyk-pop .snow{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit}
+.dyk-pop .snow b{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55);animation:dykSnow linear infinite}
+@keyframes dykSnow{to{transform:translate(var(--sx,10px),520px)}}
+.dyk-pop .hd{position:relative;display:flex;gap:16px;align-items:center;margin-bottom:14px;padding-right:36px}
+.dyk-pop .bigq{flex:none;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--forest);font:900 40px/1 var(--slab);animation:dykWiggle 3s ease-in-out infinite}
+@keyframes dykWiggle{0%,80%,100%{transform:rotate(0)}85%{transform:rotate(-12deg)}90%{transform:rotate(10deg)}95%{transform:rotate(-6deg)}}
+.dyk-pop .tag{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--lime)}
+.dyk-pop h3{position:relative;font-size:22px;line-height:1.3;margin:0 0 18px;color:#fff}
+.dyk-pop .ans{position:relative;display:flex;gap:10px;flex-wrap:wrap}
+.dyk-pop .ans button{flex:1 1 140px;padding:13px 16px;border-radius:16px;border:1.5px solid rgba(168,224,127,.55);background:rgba(255,255,255,.06);color:#fff;font:800 15px var(--sans);cursor:pointer;transition:.3s var(--ease)}
+.dyk-pop .ans button:hover{background:var(--lime);color:var(--forest);border-color:var(--lime);transform:translateY(-2px)}
+.dyk-pop .step2{position:relative;display:none}
+.dyk-pop.s2 .step2{display:block;animation:dykIn .5s var(--ease)}
+.dyk-pop.s2 .ans{display:none}
+@keyframes dykIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.dyk-pop p{margin:0 0 12px;color:rgba(255,255,255,.86);font-size:15px;line-height:1.6}
+.dyk-pop .sizes{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.dyk-pop .sizes button{padding:9px 14px;border-radius:999px;border:1.5px solid rgba(168,224,127,.45);background:rgba(255,255,255,.08);color:#fff;font:800 14.5px var(--sans);cursor:pointer;transition:.25s var(--ease)}
+.dyk-pop .sizes button:hover{border-color:var(--lime)}
+.dyk-pop .sizes button[aria-pressed="true"]{background:var(--lime);color:var(--forest);border-color:var(--lime);transform:scale(1.05)}
+.dyk-pop .note{font-size:13.5px;color:rgba(255,255,255,.7)}
+.dyk-pop .acts{display:grid;gap:8px;margin-top:4px}
+.dyk-pop .acts a{display:flex;align-items:center;justify-content:center;padding:13px 16px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;transition:.3s var(--ease)}
+.dyk-pop .acts .call{background:var(--lime);color:var(--forest)}
+.dyk-pop .acts .call:hover{background:var(--lime-strong)}
+.dyk-pop .acts .mail{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.dyk-pop .acts .mail:hover{background:rgba(255,255,255,.1)}
+.dyk-pop .dimg{position:relative;display:flex;justify-content:center;background:#fff;border-radius:18px;padding:12px;margin:0 0 12px}
+.dyk-pop .dimg{height:170px}.dyk-pop .dimg img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.dyk-pop .stats{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.dyk-pop .stats div{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(168,224,127,.3)}
+.dyk-pop .stats b{display:block;font:900 22px/1.1 var(--slab);color:var(--lime)}
+.dyk-pop .stats span{font-size:13px;color:rgba(255,255,255,.78)}
+.dyk-pop .clbl{display:block;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7);margin:0 0 8px}
+.dyk-pop .nxt{position:relative;display:block;margin:12px auto 0;padding:6px 10px;border:0;background:none;color:rgba(255,255,255,.75);font:700 13.5px var(--sans);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.dyk-pop .nxt:hover{color:var(--lime)}
+.dyk-pop .body{transition:opacity .25s var(--ease)}
+.dyk-pop .body.fade{opacity:0}
+.dyk-pop.wide{width:min(480px,calc(100vw - 32px))}
+.dyk-pop .glbl{display:block;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.7);margin:2px 0 8px}
+.dyk-pop .gpv{position:relative;background:#fff;border-radius:18px;padding:16px 18px 12px;margin:0 0 10px;text-align:center;box-shadow:inset 0 0 0 3px var(--lime)}
+.dyk-pop .gpv img{display:block;width:100%;max-width:300px;height:150px;object-fit:contain;margin:0 auto;transition:opacity .22s var(--ease),transform .35s var(--ease)}
+.dyk-pop .gpv img.out{opacity:0;transform:scale(.96)}
+.dyk-pop .gpv .cap{margin-top:8px;color:var(--forest)}
+.dyk-pop .gpv .cap b{display:block;font:900 19px/1.15 var(--slab);letter-spacing:.06em;text-transform:uppercase}
+.dyk-pop .gpv .cap span{font-size:13px;font-weight:700;color:var(--muted)}
+.dyk-pop .ggrid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 12px}
+.dyk-pop .ggrid button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 4px 6px;border-radius:12px;border:2px solid transparent;background:rgba(255,255,255,.92);cursor:pointer;transition:transform .25s var(--ease),border-color .25s,background .25s}
+.dyk-pop .ggrid button:hover{transform:translateY(-2px);background:#fff}
+.dyk-pop .ggrid button[aria-pressed="true"]{border-color:var(--lime);background:#fff;box-shadow:0 0 0 3px rgba(168,224,127,.35)}
+.dyk-pop .ggrid img{width:100%;height:34px;object-fit:contain}
+.dyk-pop .ggrid b{font:800 10.5px/1.1 var(--sans);color:var(--forest);letter-spacing:.03em;text-transform:uppercase}
+.dyk-pop .ggrid small{font-size:9.5px;line-height:1.1;color:var(--muted);text-align:center}
+@media (max-width:400px){.dyk-pop .ggrid{grid-template-columns:repeat(3,1fr)}}
+.dyk-pop .holiday{margin-top:14px;text-align:center;font:700 italic 15.5px var(--slab);color:var(--lime)}
+@media (max-width:640px){.dyk-fab{right:14px;bottom:62px;padding:5px}.dyk-fab .lbl{display:none}.dyk-pop{right:16px;bottom:16px}}
+@media (prefers-reduced-motion: reduce){.dyk-fab .qm::after,.dyk-pop .snow{display:none}.dyk-pop .bigq{animation:none}.dyk-pop,.dyk-fab{transition:none}}
+
 /* delivery detail */
 .dlg{position:fixed;inset:0;z-index:300;display:none}
 .dlg.open{display:block}
@@ -2073,6 +2145,7 @@ var T = {
   from: "From",
   fDate: "Arrived", fMat: "Material", fSup: "Supplier", fOrig: "Origin", fPhotos: "Photos",
   noTrucks: "No deliveries posted yet.",
+  inStock: "Now in stock", dykTag: "Did you know?", callNow: "Call (703) 751-3008", emailUs: "Email sales@expertfence.com", askSize: "Ask about {s} by email", closeLbl: "Close", dykNext: "Show me another \"Did you know?\" →",
   added: "Added to your quote",
   addBtn: "+ Add to quote",
   all: "All",
@@ -2228,6 +2301,88 @@ var T = {
   var toastT;
   function toast(msg){ var t=document.getElementById('toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(function(){ t.classList.remove('on'); },2200); }
 
+  /* ---------- "Did you know?" interactive pop-ups (a different one for each visit) ---------- */
+  (function(){
+    var PR = (window.EF_PROMOS || []).filter(Boolean); if (!PR.length) return;
+    function ss(k,v){ try { if (v===undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k,v); } catch(e){ return null; } }
+    function ls(k,v){ try { if (v===undefined) return localStorage.getItem(k); localStorage.setItem(k,v); } catch(e){ return null; } }
+    // pick: same promo during one visit; each new visit moves on to the next; first visit starts at random
+    var idx = parseInt(ss('efs-dyk-cur'),10);
+    if (isNaN(idx) || idx>=PR.length) {
+      var nx = parseInt(ls('efs-dyk-next'),10);
+      idx = (isNaN(nx) || nx>=PR.length) ? Math.floor(Math.random()*PR.length) : nx;
+      ss('efs-dyk-cur', String(idx)); ls('efs-dyk-next', String((idx+1)%PR.length));
+    }
+    var autoDone = ss('efs-dyk-auto')==='1';
+    var fab = document.createElement('button'); fab.type='button'; fab.className='dyk-fab'; fab.setAttribute('aria-haspopup','dialog');
+    fab.innerHTML = '<span class="qm" aria-hidden="true">?<i></i></span><span class="lbl">'+T.dykTag+'</span>';
+    fab.setAttribute('aria-label', T.dykTag);
+    if (autoDone) fab.classList.add('seen');
+    var pop = document.createElement('div'); pop.className='dyk-pop'; pop.setAttribute('role','dialog'); pop.setAttribute('aria-label',T.dykTag); pop.setAttribute('aria-hidden','true');
+    var flakes=''; for (var i=0;i<14;i++) flakes+='<b style="left:'+(Math.random()*100).toFixed(1)+'%;animation-duration:'+(6+Math.random()*6).toFixed(1)+'s;animation-delay:-'+(Math.random()*8).toFixed(1)+'s;--sx:'+((Math.random()-.5)*60).toFixed(0)+'px;transform:scale('+(0.4+Math.random()*0.8).toFixed(2)+')"></b>';
+    pop.innerHTML = '<div class="snow" aria-hidden="true">'+flakes+'</div><button class="x" type="button" aria-label="'+T.closeLbl+'">×</button><div class="body"></div>';
+    document.body.appendChild(fab); document.body.appendChild(pop);
+    var bodyEl = pop.querySelector('.body'), P, size='';
+    function list(v){ return Array.isArray(v) ? v : (v ? (v[LANG] || v.en || []) : []); }
+    function setMail(){ var m = pop.querySelector('.mail'); if (!m) return; m.href = 'mailto:sales@expertfence.com?subject=' + encodeURIComponent(tx(P.subject) + (size ? ' - ' + size : '')); m.textContent = size ? T.askSize.replace('{s}', size) : T.emailUs; }
+    function render(){
+      P = PR[idx]; size=''; pop.classList.remove('s2'); pop.classList.toggle('wide', !!P.gallery);
+      bodyEl.innerHTML =
+        '<div class="hd"><div class="bigq" aria-hidden="true">?</div><span class="tag">'+T.dykTag+'</span></div>'+
+        '<h3>'+esc(tx(P.q))+'</h3>'+
+        '<div class="ans"><button type="button" data-a="yes">'+esc(tx(P.yes))+'</button><button type="button" data-a="no">'+esc(tx(P.no))+'</button></div>'+
+        '<div class="step2"><p class="resp"></p>'+
+          (P.img?'<div class="dimg"><img src="'+esc(src(P.img))+'" alt="'+esc(tx(P.imgAlt))+'"></div>':'')+
+          (P.stats&&P.stats.length?'<div class="stats">'+P.stats.map(function(s){ return '<div><b>'+esc(s.big)+'</b><span>'+esc(s[LANG]||s.en)+'</span></div>'; }).join('')+'</div>':'')+
+          (P.gallery&&P.gallery.length?'<span class="glbl">'+esc(tx(P.galleryLabel))+'</span>'+
+            '<div class="gpv"><img src="'+esc(src(P.gallery[0].img))+'" alt=""><div class="cap"><b></b><span></span></div></div>'+
+            '<div class="ggrid" role="group">'+P.gallery.map(function(g,k){ return '<button type="button" aria-pressed="false" data-g="'+k+'"><img src="'+esc(src(g.img))+'" alt="" loading="lazy"><b>'+esc(g.name)+'</b><small>'+esc((g.top?g.top+' · ':'')+g.bottom)+'</small></button>'; }).join('')+'</div>':'')+
+          (P.chipsLabel?'<span class="clbl">'+esc(tx(P.chipsLabel))+'</span>':'')+
+          '<div class="sizes" role="group">'+list(P.sizes).map(function(z){ return '<button type="button" aria-pressed="false" data-size="'+esc(z)+'">'+esc(z)+'</button>'; }).join('')+'</div>'+
+          (P.note?'<p class="note">'+esc(tx(P.note))+'</p>':'')+
+          '<div class="acts"><a class="call" href="tel:+17037513008">'+T.callNow+'</a><a class="mail" href="#">'+T.emailUs+'</a></div>'+
+          (P.holiday?'<div class="holiday">'+esc(tx(P.holiday))+'</div>':'')+
+        '</div>'+
+        (PR.length>1?'<button type="button" class="nxt">'+T.dykNext+'</button>':'');
+      setMail();
+      if (P.gallery && P.gallery.length) pickStyle(0, false);
+    }
+    function gLabel(g){ return g.name + (g.top ? ' ' + g.top : '') + ', ' + g.bottom; }
+    function pickStyle(k, user){
+      var g = P.gallery[k]; if (!g) return;
+      pop.querySelectorAll('.ggrid button').forEach(function(b,i){ b.setAttribute('aria-pressed', i===k?'true':'false'); });
+      var pv = pop.querySelector('.gpv'), im = pv.querySelector('img');
+      function put(){ im.src = src(g.img); im.alt = gLabel(g); pv.querySelector('b').textContent = g.name; pv.querySelector('span').textContent = (g.top ? g.top + ' · ' : '') + g.bottom; }
+      if (user && !reduce) { im.classList.add('out'); setTimeout(function(){ put(); im.classList.remove('out'); }, 180); } else put();
+      size = user ? gLabel(g) : ''; setMail();
+    }
+    render();
+    function open(){ pop.classList.add('open'); pop.setAttribute('aria-hidden','false'); fab.classList.add('pop-open','seen'); ss('efs-dyk-auto','1');
+      setTimeout(function(){ var b=pop.querySelector(pop.classList.contains('s2')?'.sizes button, .call':'.ans button'); if(b) b.focus({preventScroll:true}); },350); }
+    function close(){ if(!pop.classList.contains('open')) return; pop.classList.remove('open'); pop.setAttribute('aria-hidden','true'); fab.classList.remove('pop-open'); fab.focus({preventScroll:true}); }
+    fab.addEventListener('click', open);
+    pop.querySelector('.x').addEventListener('click', close);
+    pop.addEventListener('click', function(e){
+      var a = e.target.closest('.ans button');
+      if (a) { pop.querySelector('.resp').textContent = tx(a.dataset.a==='yes' ? P.yesResp : P.noResp); pop.classList.add('s2'); pop.scrollTop=0;
+        var f=pop.querySelector('.sizes button'); if (f) f.focus({preventScroll:true}); return; }
+      var gb = e.target.closest('.ggrid button');
+      if (gb) { pickStyle(+gb.dataset.g, true); return; }
+      var c = e.target.closest('.sizes button');
+      if (c) { var on = c.getAttribute('aria-pressed')!=='true';
+        pop.querySelectorAll('.sizes button').forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+        c.setAttribute('aria-pressed', on?'true':'false'); size = on ? c.dataset.size : ''; setMail(); return; }
+      if (e.target.closest('.nxt')) { idx = (idx+1)%PR.length; ss('efs-dyk-cur', String(idx)); ls('efs-dyk-next', String((idx+1)%PR.length));
+        bodyEl.classList.add('fade'); setTimeout(function(){ render(); pop.scrollTop=0; bodyEl.classList.remove('fade'); var b=pop.querySelector('.ans button'); if(b) b.focus({preventScroll:true}); },250); }
+    });
+    document.addEventListener('keydown', function(e){ if (e.key==='Escape' && pop.classList.contains('open')) close(); });
+    document.addEventListener('click', function(e){ if (pop.classList.contains('open') && !pop.contains(e.target) && !fab.contains(e.target)) close(); });
+    function ready(){ if (document.body.classList.contains('entering')) return setTimeout(ready, 400);
+      setTimeout(function(){ fab.classList.add('on'); }, 600);
+      if (!autoDone) setTimeout(function(){ if (!document.querySelector('.dlg.open')) open(); }, 4500); }
+    ready();
+  })();
+
   /* ---------- Deliveries ---------- */
   var delDone = false;
   function card(d,i){
@@ -2237,7 +2392,7 @@ var T = {
       '<div class="date-badge"><b>'+dt.getDate()+'</b><span>'+fmt(d.date,{month:'short'})+' '+dt.getFullYear()+'</span></div>'+
       '<div class="count-badge">'+d.photos.length+' '+(d.photos.length===1?T.photo:T.photos)+'</div></div>'+
       '<div class="body"><div class="mat">'+esc(tx(d.material))+'</div><h3>'+esc(tx(d.title))+'</h3><p>'+esc(tx(d.summary))+'</p>'+
-      '<div class="meta"><span class="from">'+T.from+' <b>'+esc(d.supplier)+'</b></span><button class="btn btn-primary btn-sm" type="button" data-open="'+esc(d.id)+'">'+T.viewMore+'</button></div></div></article>';
+      '<div class="meta"><span class="from">'+(d.supplier ? T.from+' <b>'+esc(d.supplier)+'</b>' : '<b>'+T.inStock+'</b>')+'</span><button class="btn btn-primary btn-sm" type="button" data-open="'+esc(d.id)+'">'+T.viewMore+'</button></div></div></article>';
   }
   function renderDeliveries(){
     if (delDone) return; delDone = true;
@@ -2281,7 +2436,7 @@ var T = {
     dlg.querySelector('.facts').innerHTML =
       '<li><span>'+T.fDate+'</span><b>'+fmt(d.date,{month:'long',day:'numeric',year:'numeric'})+'</b></li>'+
       '<li><span>'+T.fMat+'</span><b>'+esc(tx(d.material))+'</b></li>'+
-      '<li><span>'+T.fSup+'</span><b>'+esc(d.supplier)+'</b></li>'+
+      (d.supplier?'<li><span>'+T.fSup+'</span><b>'+esc(d.supplier)+'</b></li>':'')+
       (d.origin?'<li><span>'+T.fOrig+'</span><b>'+esc(tx(d.origin))+'</b></li>':'')+
       '<li><span>'+T.fPhotos+'</span><b>'+d.photos.length+'</b></li>';
     dlg.querySelector('.thumbs').innerHTML = d.photos.map(function(p,k){ return '<button type="button" aria-label="'+(k+1)+'"><img src="'+esc(src(p))+'" alt=""></button>'; }).join('');
