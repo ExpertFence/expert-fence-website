@@ -10,7 +10,7 @@ window.EF_DELIVERIES = [
     origin: { en: "Unloaded at our Alexandria yard", es: "Descargado en nuestra yarda de Alexandria" },
     material: { en: "Welded Wire Mesh", es: "Malla de alambre soldado (welded wire)" },
     photos: [
-      "assets/img/trucks/2026-12-21-welded-wire-1.jpg"
+      "assets/img/trucks/2026-12-21-welded-wire-1.webp"
     ],
     title: {
       en: "A full truck of welded wire, just before Christmas",
@@ -31,8 +31,8 @@ window.EF_DELIVERIES = [
     origin: { en: "Unloaded at our Alexandria yard", es: "Descargado en nuestra yarda de Alexandria" },
     material: { en: "Gate Hardware: T-Hinges, Vinyl Hinges & Latches", es: "Herrajes: bisagras T, bisagras y cerrojos para vinyl" },
     photos: [
-      "assets/img/trucks/2026-12-21-hardware-1.jpg",
-      "assets/img/trucks/2026-12-21-hardware-2.jpg"
+      "assets/img/trucks/2026-12-21-hardware-1.webp",
+      "assets/img/trucks/2026-12-21-hardware-2.webp"
     ],
     title: {
       en: "Four pallets of hardware, in time for the holidays",
@@ -54,8 +54,8 @@ window.EF_DELIVERIES = [
     origin: { en: "Portland, Oregon", es: "Portland, Oregón" },
     material: { en: "1x6 Cedar, Knotty & Clear", es: "Cedro 1x6, nudoso y clear" },
     photos: [
-      "assets/img/trucks/2026-11-25-hampton-cedar-1.jpg",
-      "assets/img/trucks/2026-11-25-hampton-cedar-2.jpg"
+      "assets/img/trucks/2026-11-25-hampton-cedar-1.webp",
+      "assets/img/trucks/2026-11-25-hampton-cedar-2.webp"
     ],
     title: {
       en: "A full container of 1x6 cedar, knotty and clear",
@@ -77,8 +77,8 @@ window.EF_DELIVERIES = [
     origin: { en: "Portland, Oregon", es: "Portland, Oregón" },
     material: { en: "Western Red Cedar", es: "Cedro rojo del oeste" },
     photos: [
-      "assets/img/trucks/2026-11-24-hampton-wrc-1.jpg",
-      "assets/img/trucks/2026-11-24-hampton-wrc-2.jpg"
+      "assets/img/trucks/2026-11-24-hampton-wrc-1.webp",
+      "assets/img/trucks/2026-11-24-hampton-wrc-2.webp"
     ],
     title: {
       en: "Western Red Cedar, from the Pacific Northwest to Alexandria",
