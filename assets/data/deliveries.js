@@ -5,6 +5,31 @@
    ===================================================================== */
 window.EF_DELIVERIES = [
   {
+    id: "2026-12-22-wrc-cedar",
+    date: "2026-12-22",
+    origin: { en: "Unloaded at our Alexandria yard", es: "Descargado en nuestra yarda de Alexandria" },
+    material: { en: "Western Red Cedar: 1x6x6, 1x6x10, 2x4x8, 2x4x10, 4x4 & 6x6", es: "Cedro rojo del oeste: 1x6x6, 1x6x10, 2x4x8, 2x4x10, 4x4 y 6x6" },
+    photos: [
+      "assets/img/trucks/2026-12-22-wrc-cedar-2.webp",
+      "assets/img/trucks/2026-12-22-wrc-cedar-1.webp",
+      "assets/img/trucks/2026-12-22-wrc-cedar-3.webp",
+      "assets/img/trucks/2026-12-22-wrc-cedar-5.webp",
+      "assets/img/trucks/2026-12-22-wrc-cedar-4.webp"
+    ],
+    title: {
+      en: "A truck packed with fresh Western Red Cedar",
+      es: "Un camión repleto de cedro rojo del oeste recién llegado"
+    },
+    summary: {
+      en: "Today our truck rolled in full of Western Red Cedar: 1x6x6 and 1x6x10 boards, 2x4x8 and 2x4x10 rails, plus 4x4 and 6x6 posts.",
+      es: "Hoy nuestro camión llegó repleto de cedro rojo del oeste: tablas 1x6x6 y 1x6x10, rieles 2x4x8 y 2x4x10, y postes 4x4 y 6x6."
+    },
+    message: {
+      en: "December 22: our truck pulled into the Alexandria yard stacked high with wrapped bundles of Western Red Cedar, and every bundle is now unloaded and in stock.\n\nThis load covers a complete cedar fence from the ground up: 1x6x6 and 1x6x10 boards for pickets and privacy, 2x4x8 and 2x4x10 rails, and 4x4 and 6x6 posts. Western Red Cedar is naturally rot- and insect-resistant, stays straight, and weathers to a beautiful silver gray, or keeps its warm reddish tone with a stain.\n\nFresh stock goes fast before the new year. Email sales@expertfence.com or call (703) 751-3008 to reserve yours, or come see it at the yard.",
+      es: "22 de diciembre: nuestro camión entró a la yarda de Alexandria cargado hasta arriba de paquetes envueltos de cedro rojo del oeste, y ya todo está descargado y en inventario.\n\nEsta carga cubre una cerca de cedro completa, desde el suelo hasta arriba: tablas 1x6x6 y 1x6x10 para piquetes y privacidad, rieles 2x4x8 y 2x4x10, y postes 4x4 y 6x6. El cedro rojo del oeste resiste naturalmente la pudrición y los insectos, se mantiene derecho y con el tiempo toma un hermoso gris plateado, o conserva su cálido tono rojizo con un sellador.\n\nEl material fresco se va rápido antes del año nuevo. Escriba a sales@expertfence.com o llame al (703) 751-3008 para apartar el suyo, o venga a verlo a la yarda."
+    }
+  },
+  {
     id: "2026-12-21-welded-wire",
     date: "2026-12-21",
     origin: { en: "Unloaded at our Alexandria yard", es: "Descargado en nuestra yarda de Alexandria" },
